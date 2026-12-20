@@ -369,13 +369,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "برتقال طبيعي معصور طازج يومياً غني بفيتامين سي",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 45,
+    "basePrice": 55,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 45,
+        "price": 55,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -385,7 +385,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -395,7 +395,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 350,
+        "price": 400,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -406,7 +406,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -414,7 +414,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -422,7 +422,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -430,7 +430,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -438,7 +438,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -446,7 +446,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -454,7 +454,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -462,7 +462,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -470,7 +470,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -504,13 +504,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "فراولة بلدي طازجة معصورة بقوام طبيعي منعش",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 50,
+    "basePrice": 60,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 50,
+        "price": 60,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -520,7 +520,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -530,7 +530,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 350,
+        "price": 400,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -541,7 +541,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -549,7 +549,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -557,7 +557,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -565,7 +565,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -573,7 +573,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -581,7 +581,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -589,7 +589,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -597,7 +597,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -605,7 +605,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -639,13 +639,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "جوافة طبيعية 100% غنية ومخفوقة عند الطلب",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 45,
+    "basePrice": 55,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 45,
+        "price": 55,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -655,7 +655,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -665,7 +665,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 310,
+        "price": 350,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -676,7 +676,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -684,7 +684,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -692,7 +692,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -700,7 +700,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -708,7 +708,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -716,7 +716,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -724,7 +724,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -732,7 +732,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -740,7 +740,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -774,13 +774,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "جوافة طازجة مخفوقة بالحليب الطبيعي كامل الدسم",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 55,
+    "basePrice": 65,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 55,
+        "price": 65,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -790,7 +790,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -802,7 +802,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -810,7 +810,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -818,7 +818,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -826,7 +826,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -834,7 +834,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -842,7 +842,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -850,7 +850,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -858,7 +858,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -866,7 +866,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -900,13 +900,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عصير ليمون بلدي منعش ومحلى بنعومة",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 45,
+    "basePrice": 55,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 45,
+        "price": 55,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -916,7 +916,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -928,7 +928,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -936,7 +936,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -944,7 +944,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -952,7 +952,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -960,7 +960,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -968,7 +968,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -976,7 +976,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -984,7 +984,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -992,7 +992,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -1026,13 +1026,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ليمون ونعناع أخضر فريش مخفوق مع الثلج المجروش",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 50,
+    "basePrice": 60,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 50,
+        "price": 60,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -1042,7 +1042,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -1054,7 +1054,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1062,7 +1062,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1070,7 +1070,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1078,7 +1078,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1086,7 +1086,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1094,7 +1094,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1102,7 +1102,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1110,7 +1110,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1118,7 +1118,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -1152,13 +1152,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج كريمي منعش يجمع حموضة الليمون مع نعومة الحليب",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 60,
+    "basePrice": 70,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 60,
+        "price": 70,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -1168,7 +1168,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -1180,7 +1180,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1188,7 +1188,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1196,7 +1196,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1204,7 +1204,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1212,7 +1212,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1220,7 +1220,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1228,7 +1228,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1236,7 +1236,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1244,7 +1244,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -1278,13 +1278,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "بطيخ أحمر سكري معصور ومثلج بدون ماء مضاف",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 50,
+    "basePrice": 60,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 50,
+        "price": 60,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -1294,7 +1294,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -1306,7 +1306,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1314,7 +1314,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1322,7 +1322,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1330,7 +1330,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1338,7 +1338,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1346,7 +1346,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1354,7 +1354,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1362,7 +1362,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1370,7 +1370,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -1404,13 +1404,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "بطيخ طازج ممزوج بأوراق النعناع الفريش المنعشة",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 55,
+    "basePrice": 65,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 55,
+        "price": 65,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -1420,7 +1420,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -1432,7 +1432,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1440,7 +1440,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1448,7 +1448,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1456,7 +1456,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1464,7 +1464,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1472,7 +1472,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1480,7 +1480,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1488,7 +1488,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1496,7 +1496,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -1530,13 +1530,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "توليفة ثلاثية منعشة من البطيخ والفراولة والنعناع",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 60,
+    "basePrice": 70,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 60,
+        "price": 70,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -1546,7 +1546,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -1558,7 +1558,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1566,7 +1566,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1574,7 +1574,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1582,7 +1582,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1590,7 +1590,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1598,7 +1598,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1606,7 +1606,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1614,7 +1614,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1622,7 +1622,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -1656,13 +1656,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "تمر طازج مخفوق بالحليب الطبيعي المغذي والمشبع",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 55,
+    "basePrice": 65,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 55,
+        "price": 65,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -1672,7 +1672,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -1684,7 +1684,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1692,7 +1692,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1700,7 +1700,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1708,7 +1708,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1716,7 +1716,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1724,7 +1724,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1732,7 +1732,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1740,7 +1740,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1748,7 +1748,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -1782,13 +1782,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موز بلدي طازج مخفوق بالحليب الطبيعي البارد",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 50,
+    "basePrice": 60,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 50,
+        "price": 60,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -1798,7 +1798,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -1810,7 +1810,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1818,7 +1818,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1826,7 +1826,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1834,7 +1834,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1842,7 +1842,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1850,7 +1850,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1858,7 +1858,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1866,7 +1866,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1874,7 +1874,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -1908,13 +1908,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "فراولة طازجة مخفوقة بالحليب بنكهة كريمية مخملية",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 60,
+    "basePrice": 70,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 60,
+        "price": 70,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -1924,7 +1924,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -1936,7 +1936,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1944,7 +1944,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1952,7 +1952,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1960,7 +1960,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1968,7 +1968,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1976,7 +1976,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1984,7 +1984,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -1992,7 +1992,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2000,7 +2000,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -2034,13 +2034,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كانتالوب طبيعي طازج وبارد بقوام خفيف ومنعش",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 45,
+    "basePrice": 55,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 45,
+        "price": 55,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -2050,7 +2050,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -2062,7 +2062,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2070,7 +2070,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2078,7 +2078,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2086,7 +2086,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2094,7 +2094,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2102,7 +2102,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2110,7 +2110,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2118,7 +2118,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2126,7 +2126,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -2160,13 +2160,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "حب رمان طازج معصور بلونه الياقوتي الغني بمضادات الأكسدة",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 60,
+    "basePrice": 70,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 60,
+        "price": 70,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -2176,7 +2176,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -2188,7 +2188,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2196,7 +2196,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2204,7 +2204,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2212,7 +2212,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2220,7 +2220,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2228,7 +2228,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2236,7 +2236,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2244,7 +2244,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2252,7 +2252,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -2296,7 +2296,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "volumeLabel": "موسمي",
         "isDefault": true,
         "availability": "unavailable",
-        "extractionStatus": "needs_review"
+        "extractionStatus": "verified"
       }
     ],
     "availableAddons": [
@@ -2304,7 +2304,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2312,7 +2312,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2320,7 +2320,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2328,7 +2328,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2336,7 +2336,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2344,7 +2344,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2352,7 +2352,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2360,7 +2360,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2368,7 +2368,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -2412,7 +2412,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "volumeLabel": "موسمي",
         "isDefault": true,
         "availability": "unavailable",
-        "extractionStatus": "needs_review"
+        "extractionStatus": "verified"
       }
     ],
     "availableAddons": [
@@ -2420,7 +2420,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2428,7 +2428,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2436,7 +2436,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2444,7 +2444,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2452,7 +2452,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2460,7 +2460,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2468,7 +2468,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2476,7 +2476,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2484,7 +2484,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -2518,26 +2518,16 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "برقوق طبيعي بنكهة حامضة حلوة منعشة",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 45,
+    "basePrice": 0,
     "sizes": [
       {
-        "id": "l",
-        "nameAr": "حجم L",
-        "nameEn": "Size L",
-        "price": 45,
-        "volumeLabel": "L",
+        "id": "seasonal",
+        "nameAr": "حسب الموسم",
+        "nameEn": "Seasonal",
+        "price": 0,
+        "volumeLabel": "موسمي",
         "isDefault": true,
-        "availability": "available",
-        "extractionStatus": "verified"
-      },
-      {
-        "id": "liter",
-        "nameAr": "حجم لتر",
-        "nameEn": "1 Liter",
-        "price": 85,
-        "volumeLabel": "1L",
-        "isDefault": false,
-        "availability": "available",
+        "availability": "unavailable",
         "extractionStatus": "verified"
       }
     ],
@@ -2546,7 +2536,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2554,7 +2544,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2562,7 +2552,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2570,7 +2560,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2578,7 +2568,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2586,7 +2576,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2594,7 +2584,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2602,7 +2592,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2610,7 +2600,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -2634,7 +2624,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     },
     "verifiedFromAsset": "raw_assets/843458063_122230952276500364_261235849293952816_n.jpg",
     "extractionStatus": "verified",
-    "availability": "available"
+    "availability": "unavailable"
   },
   {
     "id": "fj-19",
@@ -2644,16 +2634,16 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كيوي طبيعي معصور بقوام غني ومنعش",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 180,
+    "basePrice": 0,
     "sizes": [
       {
-        "id": "liter",
-        "nameAr": "حجم لتر",
-        "nameEn": "1 Liter",
-        "price": 180,
-        "volumeLabel": "1L",
+        "id": "seasonal",
+        "nameAr": "حسب الموسم",
+        "nameEn": "Seasonal",
+        "price": 0,
+        "volumeLabel": "موسمي",
         "isDefault": true,
-        "availability": "available",
+        "availability": "unavailable",
         "extractionStatus": "verified"
       }
     ],
@@ -2662,7 +2652,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2670,7 +2660,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2678,7 +2668,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2686,7 +2676,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2694,7 +2684,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2702,7 +2692,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2710,7 +2700,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2718,7 +2708,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2726,7 +2716,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -2750,7 +2740,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     },
     "verifiedFromAsset": "raw_assets/843458063_122230952276500364_261235849293952816_n.jpg",
     "extractionStatus": "verified",
-    "availability": "available"
+    "availability": "unavailable"
   },
   {
     "id": "fj-20",
@@ -2760,16 +2750,16 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عصير تفاح طبيعي معصور طازج بدون سكر مضاف",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 130,
+    "basePrice": 0,
     "sizes": [
       {
-        "id": "liter",
-        "nameAr": "حجم لتر",
-        "nameEn": "1 Liter",
-        "price": 130,
-        "volumeLabel": "1L",
+        "id": "seasonal",
+        "nameAr": "حسب الموسم",
+        "nameEn": "Seasonal",
+        "price": 0,
+        "volumeLabel": "موسمي",
         "isDefault": true,
-        "availability": "available",
+        "availability": "unavailable",
         "extractionStatus": "verified"
       }
     ],
@@ -2778,7 +2768,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2786,7 +2776,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2794,7 +2784,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2802,7 +2792,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2810,7 +2800,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2818,7 +2808,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2826,7 +2816,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2834,7 +2824,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2842,7 +2832,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -2866,7 +2856,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     },
     "verifiedFromAsset": "raw_assets/843458063_122230952276500364_261235849293952816_n.jpg",
     "extractionStatus": "verified",
-    "availability": "available"
+    "availability": "unavailable"
   },
   {
     "id": "fj-21",
@@ -2876,16 +2866,16 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أناناس طبيعي معصور بنكهة استوائية مركزة",
     "categorySlug": "fresh-juices",
     "categoryNameAr": "عصائر فريش",
-    "basePrice": 210,
+    "basePrice": 0,
     "sizes": [
       {
-        "id": "liter",
-        "nameAr": "حجم لتر",
-        "nameEn": "1 Liter",
-        "price": 210,
-        "volumeLabel": "1L",
+        "id": "seasonal",
+        "nameAr": "حسب الموسم",
+        "nameEn": "Seasonal",
+        "price": 0,
+        "volumeLabel": "موسمي",
         "isDefault": true,
-        "availability": "available",
+        "availability": "unavailable",
         "extractionStatus": "verified"
       }
     ],
@@ -2894,7 +2884,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2902,7 +2892,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2910,7 +2900,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2918,7 +2908,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2926,7 +2916,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2934,7 +2924,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2942,7 +2932,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2950,7 +2940,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -2958,7 +2948,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -2982,7 +2972,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     },
     "verifiedFromAsset": "raw_assets/843458063_122230952276500364_261235849293952816_n.jpg",
     "extractionStatus": "verified",
-    "availability": "available"
+    "availability": "unavailable"
   },
   {
     "id": "fj-22",
@@ -3002,7 +2992,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "volumeLabel": "موسمي",
         "isDefault": true,
         "availability": "unavailable",
-        "extractionStatus": "needs_review"
+        "extractionStatus": "verified"
       }
     ],
     "availableAddons": [
@@ -3010,7 +3000,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3018,7 +3008,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3026,7 +3016,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3034,7 +3024,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3042,7 +3032,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3050,7 +3040,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3058,7 +3048,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3066,7 +3056,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3074,7 +3064,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -3108,13 +3098,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قصب صعيدي معصور طازج على البارد وفوري",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 25,
+    "basePrice": 29,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 25,
+        "price": 29,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -3124,7 +3114,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 50,
+        "price": 60,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -3134,7 +3124,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 190,
+        "price": 220,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -3145,7 +3135,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3153,7 +3143,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3161,7 +3151,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3169,7 +3159,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3177,7 +3167,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3185,7 +3175,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3193,7 +3183,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3201,7 +3191,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3209,7 +3199,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -3243,13 +3233,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قصب طازج مخفوق بالحليب الطبيعي بنكهة غنية مميزة",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 35,
+    "basePrice": 40,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 35,
+        "price": 40,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -3259,7 +3249,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -3269,7 +3259,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 270,
+        "price": 300,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -3280,7 +3270,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3288,7 +3278,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3296,7 +3286,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3304,7 +3294,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3312,7 +3302,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3320,7 +3310,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3328,7 +3318,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3336,7 +3326,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3344,7 +3334,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -3378,13 +3368,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج حلاوة القصب مع انتعاش البرتقال البلدي",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 35,
+    "basePrice": 40,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 35,
+        "price": 40,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -3394,7 +3384,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -3404,7 +3394,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 270,
+        "price": 300,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -3415,7 +3405,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3423,7 +3413,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3431,7 +3421,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3439,7 +3429,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3447,7 +3437,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3455,7 +3445,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3463,7 +3453,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3471,7 +3461,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3479,7 +3469,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -3513,13 +3503,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قصب فريش مضاف إليه زنجبيل طازج حار ومنعش",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 45,
+    "basePrice": 50,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 45,
+        "price": 50,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -3529,7 +3519,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -3541,7 +3531,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3549,7 +3539,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3557,7 +3547,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3565,7 +3555,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3573,7 +3563,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3581,7 +3571,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3589,7 +3579,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3597,7 +3587,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3605,7 +3595,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -3639,13 +3629,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قصب طازج ممزوج بعصير الأناناس الاستوائي",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 45,
+    "basePrice": 50,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 45,
+        "price": 50,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -3655,7 +3645,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -3667,7 +3657,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3675,7 +3665,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3683,7 +3673,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3691,7 +3681,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3699,7 +3689,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3707,7 +3697,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3715,7 +3705,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3723,7 +3713,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3731,7 +3721,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -3765,13 +3755,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "خلطة فروتيلا المفضلة من القصب مع السوبيا المثلجة",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 35,
+    "basePrice": 40,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 35,
+        "price": 40,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -3781,7 +3771,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -3791,7 +3781,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 270,
+        "price": 300,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -3802,7 +3792,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3810,7 +3800,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3818,7 +3808,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3826,7 +3816,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3834,7 +3824,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3842,7 +3832,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3850,7 +3840,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3858,7 +3848,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3866,7 +3856,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -3900,13 +3890,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قصب طبيعي مع قطرات الليمون البلدي لكسر السكرية بانتعاش",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 35,
+    "basePrice": 40,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 35,
+        "price": 40,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -3916,7 +3906,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -3928,7 +3918,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3936,7 +3926,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3944,7 +3934,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3952,7 +3942,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3960,7 +3950,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3968,7 +3958,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3976,7 +3966,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3984,7 +3974,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -3992,7 +3982,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -4026,13 +4016,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قصب طبيعي مع عصير الجزر الطازج الغني بفيتامين أ",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 40,
+    "basePrice": 50,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 40,
+        "price": 50,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -4042,7 +4032,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -4054,7 +4044,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4062,7 +4052,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4070,7 +4060,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4078,7 +4068,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4086,7 +4076,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4094,7 +4084,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4102,7 +4092,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4110,7 +4100,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4118,7 +4108,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -4152,13 +4142,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "تمر هندي طبيعي أسواني أصلي محضر على أصوله",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 35,
+    "basePrice": 40,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 35,
+        "price": 40,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -4168,7 +4158,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -4178,7 +4168,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 270,
+        "price": 300,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -4189,7 +4179,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4197,7 +4187,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4205,7 +4195,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4213,7 +4203,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4221,7 +4211,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4229,7 +4219,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4237,7 +4227,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4245,7 +4235,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4253,7 +4243,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -4287,13 +4277,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عناب مركز من زهور الكركديه الأسوانية المثلجة",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 40,
+    "basePrice": 45,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 40,
+        "price": 45,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -4303,7 +4293,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 75,
+        "price": 100,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -4313,7 +4303,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 280,
+        "price": 310,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -4324,7 +4314,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4332,7 +4322,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4340,7 +4330,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4348,7 +4338,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4356,7 +4346,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4364,7 +4354,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4372,7 +4362,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4380,7 +4370,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4388,7 +4378,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -4422,13 +4412,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "خروب مجروش ومستخلص بالطريقة التراثية الغنية",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 40,
+    "basePrice": 45,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 40,
+        "price": 45,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -4438,7 +4428,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 75,
+        "price": 100,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -4448,7 +4438,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 280,
+        "price": 310,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -4459,7 +4449,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4467,7 +4457,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4475,7 +4465,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4483,7 +4473,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4491,7 +4481,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4499,7 +4489,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4507,7 +4497,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4515,7 +4505,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4523,7 +4513,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -4557,13 +4547,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "دوم بلدي منقوع ومبرد بنكهته التراثية الفواحة",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 40,
+    "basePrice": 45,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 40,
+        "price": 45,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -4573,7 +4563,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 80,
+        "price": 90,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -4585,7 +4575,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4593,7 +4583,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4601,7 +4591,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4609,7 +4599,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4617,7 +4607,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4625,7 +4615,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4633,7 +4623,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4641,7 +4631,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4649,7 +4639,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -4683,13 +4673,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "دوم مركز مخفوق بالحليب الطبيعي بقوام كريمي",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 50,
+    "basePrice": 60,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 50,
+        "price": 60,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -4699,7 +4689,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -4711,7 +4701,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4719,7 +4709,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4727,7 +4717,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4735,7 +4725,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4743,7 +4733,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4751,7 +4741,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4759,7 +4749,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4767,7 +4757,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4775,7 +4765,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -4809,13 +4799,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مشروب شرقي تراثي غني بنكهة جوز الهند والمكسرات",
     "categorySlug": "oriental-juices",
     "categoryNameAr": "عصائر شرقية",
-    "basePrice": 40,
+    "basePrice": 50,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 40,
+        "price": 50,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -4825,7 +4815,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 80,
+        "price": 90,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -4837,7 +4827,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4845,7 +4835,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4853,7 +4843,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4861,7 +4851,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4869,7 +4859,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4877,7 +4867,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4885,7 +4875,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4893,7 +4883,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4901,7 +4891,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -4935,13 +4925,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سوبيا فروتيلا الأصلية بحليب جوز الهند الطبيعي ونكهة الفانيليا",
     "categorySlug": "sobya-world",
     "categoryNameAr": "عالم السوبيا",
-    "basePrice": 45,
+    "basePrice": 55,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 45,
+        "price": 55,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -4951,7 +4941,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -4961,7 +4951,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 320,
+        "price": 375,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -4972,7 +4962,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4980,7 +4970,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4988,7 +4978,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -4996,7 +4986,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5004,7 +4994,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5012,7 +5002,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5020,7 +5010,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5028,7 +5018,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5036,7 +5026,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -5072,13 +5062,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سوبيا مثلجة ممزوجة بقطع وبيوريه مانجو فروتيلا الفاخرة",
     "categorySlug": "sobya-world",
     "categoryNameAr": "عالم السوبيا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -5088,7 +5078,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 140,
+        "price": 160,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -5100,7 +5090,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5108,7 +5098,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5116,7 +5106,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5124,7 +5114,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5132,7 +5122,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5140,7 +5130,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5148,7 +5138,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5156,7 +5146,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5164,7 +5154,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -5199,13 +5189,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سوبيا طازجة مخفوقة مع الموز البلدي والحليب",
     "categorySlug": "sobya-world",
     "categoryNameAr": "عالم السوبيا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -5215,7 +5205,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 140,
+        "price": 160,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -5227,7 +5217,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5235,7 +5225,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5243,7 +5233,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5251,7 +5241,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5259,7 +5249,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5267,7 +5257,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5275,7 +5265,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5283,7 +5273,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5291,7 +5281,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -5326,13 +5316,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج السوبيا اللذيذة مع لمسة قهوة الموكا والشوكولاتة",
     "categorySlug": "sobya-world",
     "categoryNameAr": "عالم السوبيا",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -5342,7 +5332,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 150,
+        "price": 170,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -5354,7 +5344,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5362,7 +5352,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5370,7 +5360,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5378,7 +5368,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5386,7 +5376,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5394,7 +5384,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5402,7 +5392,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5410,7 +5400,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5418,7 +5408,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -5453,13 +5443,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سوبيا باردة مع الفراولة الفريش بلونها الوردي الجذاب",
     "categorySlug": "sobya-world",
     "categoryNameAr": "عالم السوبيا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -5469,7 +5459,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 140,
+        "price": 160,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -5481,7 +5471,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5489,7 +5479,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5497,7 +5487,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5505,7 +5495,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5513,7 +5503,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5521,7 +5511,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5529,7 +5519,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5537,7 +5527,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5545,7 +5535,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -5580,13 +5570,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سوبيا كريمية غنية بصلصة وبسكويت اللوتس المقرمش",
     "categorySlug": "sobya-world",
     "categoryNameAr": "عالم السوبيا",
-    "basePrice": 85,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -5596,7 +5586,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 175,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -5608,7 +5598,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5616,7 +5606,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5624,7 +5614,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5632,7 +5622,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5640,7 +5630,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5648,7 +5638,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5656,7 +5646,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5664,7 +5654,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5672,7 +5662,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -5707,13 +5697,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سوبيا فاخرة ممزوجة بصوص الفستق الحلبي الأصلي",
     "categorySlug": "sobya-world",
     "categoryNameAr": "عالم السوبيا",
-    "basePrice": 95,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -5723,7 +5713,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 180,
+        "price": 210,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -5735,7 +5725,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5743,7 +5733,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5751,7 +5741,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5759,7 +5749,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5767,7 +5757,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5775,7 +5765,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5783,7 +5773,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5791,7 +5781,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5799,7 +5789,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -5834,13 +5824,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سوبيا غنية بشوكولاتة النوتيلا الأصلية المخفوقة",
     "categorySlug": "sobya-world",
     "categoryNameAr": "عالم السوبيا",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -5850,7 +5840,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 170,
+        "price": 200,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -5862,7 +5852,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5870,7 +5860,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5878,7 +5868,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5886,7 +5876,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5894,7 +5884,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5902,7 +5892,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5910,7 +5900,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5918,7 +5908,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5926,7 +5916,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -5961,13 +5951,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سوبيا فروتيلا المثلجة مضاف إليها تشكيلة من قطع الفواكه الطازجة",
     "categorySlug": "sobya-world",
     "categoryNameAr": "عالم السوبيا",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -5977,7 +5967,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 170,
+        "price": 200,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -5989,7 +5979,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -5997,7 +5987,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6005,7 +5995,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6013,7 +6003,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6021,7 +6011,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6029,7 +6019,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6037,7 +6027,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6045,7 +6035,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6053,7 +6043,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -6088,13 +6078,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عصير مانجو كيت طبيعي بيور 100% بقوام ثقيل ونكهة استوائية مركزة",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 60,
+    "basePrice": 70,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 60,
+        "price": 70,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -6104,7 +6094,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -6114,7 +6104,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 420,
+        "price": 480,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -6125,7 +6115,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6133,7 +6123,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6141,7 +6131,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6149,7 +6139,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6157,7 +6147,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6165,7 +6155,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6173,7 +6163,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6181,7 +6171,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6189,7 +6179,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -6223,13 +6213,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عصير مانجو مثلج يعلوه بولة آيس كريم فانيليا غنية",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -6239,7 +6229,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 195,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -6251,7 +6241,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6259,7 +6249,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6267,7 +6257,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6275,7 +6265,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6283,7 +6273,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6291,7 +6281,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6299,7 +6289,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6307,7 +6297,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6315,7 +6305,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -6348,13 +6338,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مانجو استوائية ممزوجة مع الموز الطازج كعصير أو قطع",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -6364,7 +6354,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 140,
+        "price": 170,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -6376,7 +6366,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6384,7 +6374,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6392,7 +6382,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6400,7 +6390,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6408,7 +6398,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6416,7 +6406,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6424,7 +6414,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6432,7 +6422,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6440,7 +6430,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -6473,13 +6463,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "طبقات المانجو الكثيفة مع عصير الفراولة البلدي الطازج",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -6489,7 +6479,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -6501,7 +6491,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6509,7 +6499,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6517,7 +6507,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6525,7 +6515,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6533,7 +6523,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6541,7 +6531,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6549,7 +6539,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6557,7 +6547,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6565,7 +6555,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -6598,13 +6588,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج المانجو الاستوائية مع عصير التفاح المنعش",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -6614,7 +6604,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 150,
+        "price": 175,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -6626,7 +6616,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6634,7 +6624,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6642,7 +6632,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6650,7 +6640,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6658,7 +6648,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6666,7 +6656,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6674,7 +6664,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6682,7 +6672,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6690,7 +6680,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -6723,13 +6713,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "توليفة استوائية حيوية تجمع المانجو الحلوة مع الأناناس",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -6739,7 +6729,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 170,
+        "price": 200,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -6751,7 +6741,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6759,7 +6749,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6767,7 +6757,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6775,7 +6765,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6783,7 +6773,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6791,7 +6781,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6799,7 +6789,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6807,7 +6797,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6815,7 +6805,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -6848,13 +6838,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مانجو غنية مع انتعاش الكيوي الأخضر الحامض حلو",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -6864,7 +6854,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 195,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -6876,7 +6866,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6884,7 +6874,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6892,7 +6882,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6900,7 +6890,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6908,7 +6898,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6916,7 +6906,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6924,7 +6914,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6932,7 +6922,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -6940,7 +6930,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -6973,13 +6963,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عصير مانجو مع البطيخ الأحمر البارد لانتعاش الصيف",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -6989,7 +6979,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -7001,7 +6991,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7009,7 +6999,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7017,7 +7007,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7025,7 +7015,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7033,7 +7023,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7041,7 +7031,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7049,7 +7039,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7057,7 +7047,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7065,7 +7055,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -7126,7 +7116,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7134,7 +7124,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7142,7 +7132,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7150,7 +7140,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7158,7 +7148,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7166,7 +7156,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7174,7 +7164,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7182,7 +7172,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7190,7 +7180,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -7223,13 +7213,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "خلطة مانجو مع أوراق الجرجير البلدي الغنية بالمعادن",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 70,
+    "basePrice": 75,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 75,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -7239,7 +7229,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 145,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -7251,7 +7241,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7259,7 +7249,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7267,7 +7257,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7275,7 +7265,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7283,7 +7273,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7291,7 +7281,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7299,7 +7289,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7307,7 +7297,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7315,7 +7305,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -7348,13 +7338,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مانجو بيور مخفوقة بالحليب الطبيعي البارد لقوام مخملي",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -7364,7 +7354,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -7376,7 +7366,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7384,7 +7374,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7392,7 +7382,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7400,7 +7390,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7408,7 +7398,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7416,7 +7406,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7424,7 +7414,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7432,7 +7422,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7440,7 +7430,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -7483,7 +7473,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "volumeLabel": "موسمي",
         "isDefault": true,
         "availability": "unavailable",
-        "extractionStatus": "needs_review"
+        "extractionStatus": "verified"
       }
     ],
     "availableAddons": [
@@ -7491,7 +7481,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7499,7 +7489,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7507,7 +7497,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7515,7 +7505,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7523,7 +7513,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7531,7 +7521,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7539,7 +7529,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7547,7 +7537,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7555,7 +7545,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -7588,13 +7578,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مانجو مع زبادي طبيعي ومكسرات محمصة مقرمشة",
     "categorySlug": "mango-world",
     "categoryNameAr": "عالم المانجو",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -7606,7 +7596,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7614,7 +7604,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7622,7 +7612,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7630,7 +7620,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7638,7 +7628,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7646,7 +7636,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7654,7 +7644,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7662,7 +7652,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7670,7 +7660,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -7703,13 +7693,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سموذي مانجو كثيف ومثلج مجروش مع نكهة الفاكهة النقية",
     "categorySlug": "smoothie-world",
     "categoryNameAr": "عالم السموذي",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حجم L قياسي",
         "nameEn": "Standard L",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -7721,7 +7711,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7729,7 +7719,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7737,7 +7727,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7745,7 +7735,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7753,7 +7743,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7761,7 +7751,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7769,7 +7759,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7777,7 +7767,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7785,7 +7775,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -7819,13 +7809,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "فراولة طبيعية مجروشة مع الثلج لقوام ناعم ومنعش",
     "categorySlug": "smoothie-world",
     "categoryNameAr": "عالم السموذي",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حجم L قياسي",
         "nameEn": "Standard L",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -7837,7 +7827,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7845,7 +7835,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7853,7 +7843,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7861,7 +7851,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7869,7 +7859,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7877,7 +7867,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7885,7 +7875,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7893,7 +7883,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7901,7 +7891,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -7934,13 +7924,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سموذي بطيخ أحمر مجروش يروي العطش",
     "categorySlug": "smoothie-world",
     "categoryNameAr": "عالم السموذي",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حجم L قياسي",
         "nameEn": "Standard L",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -7952,7 +7942,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7960,7 +7950,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7968,7 +7958,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7976,7 +7966,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7984,7 +7974,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -7992,7 +7982,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8000,7 +7990,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8008,7 +7998,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8016,7 +8006,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -8049,13 +8039,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "توت أزرق نقي مجروش بنكهة استثنائية غنية بمضادات الأكسدة",
     "categorySlug": "smoothie-world",
     "categoryNameAr": "عالم السموذي",
-    "basePrice": 80,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حجم L قياسي",
         "nameEn": "Standard L",
-        "price": 80,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -8067,7 +8057,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8075,7 +8065,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8083,7 +8073,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8091,7 +8081,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8099,7 +8089,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8107,7 +8097,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8115,7 +8105,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8123,7 +8113,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8131,7 +8121,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -8165,13 +8155,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "توت أحمر طبيعي مجروش بنكهة حامضة منعشة ومثيرة",
     "categorySlug": "smoothie-world",
     "categoryNameAr": "عالم السموذي",
-    "basePrice": 80,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حجم L قياسي",
         "nameEn": "Standard L",
-        "price": 80,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -8183,7 +8173,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8191,7 +8181,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8199,7 +8189,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8207,7 +8197,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8215,7 +8205,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8223,7 +8213,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8231,7 +8221,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8239,7 +8229,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8247,7 +8237,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -8280,13 +8270,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سموذي مثلج بالليمون والنعناع الفريش المنعش للغاية",
     "categorySlug": "smoothie-world",
     "categoryNameAr": "عالم السموذي",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حجم L قياسي",
         "nameEn": "Standard L",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -8298,7 +8288,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8306,7 +8296,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8314,7 +8304,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8322,7 +8312,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8330,7 +8320,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8338,7 +8328,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8346,7 +8336,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8354,7 +8344,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8362,7 +8352,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -8395,13 +8385,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كيوي طبيعي مجروش مع الثلج بقوام سميك وحيوي",
     "categorySlug": "smoothie-world",
     "categoryNameAr": "عالم السموذي",
-    "basePrice": 105,
+    "basePrice": 120,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حجم L قياسي",
         "nameEn": "Standard L",
-        "price": 105,
+        "price": 120,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -8413,7 +8403,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8421,7 +8411,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8429,7 +8419,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8437,7 +8427,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8445,7 +8435,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8453,7 +8443,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8461,7 +8451,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8469,7 +8459,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8477,7 +8467,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -8510,13 +8500,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "بنجر طازج غني بالحديد ممزوج بالبرتقال البلدي",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 65,
+    "basePrice": 75,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 65,
+        "price": 75,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -8526,7 +8516,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -8538,7 +8528,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8546,7 +8536,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8554,7 +8544,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8562,7 +8552,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8570,7 +8560,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8578,7 +8568,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8586,7 +8576,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8594,7 +8584,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8602,7 +8592,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -8635,13 +8625,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "خلطة دم الغزال من البنجر والرمان الغنية بمضادات الأكسدة",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -8651,7 +8641,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 150,
+        "price": 175,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -8663,7 +8653,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8671,7 +8661,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8679,7 +8669,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8687,7 +8677,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8695,7 +8685,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8703,7 +8693,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8711,7 +8701,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8719,7 +8709,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8727,7 +8717,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -8759,13 +8749,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "بنجر طازج مع فراولة بلدي لمذاق حلو متوازن وصحي",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 65,
+    "basePrice": 75,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 65,
+        "price": 75,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -8775,7 +8765,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -8787,7 +8777,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8795,7 +8785,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8803,7 +8793,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8811,7 +8801,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8819,7 +8809,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8827,7 +8817,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8835,7 +8825,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8843,7 +8833,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8851,7 +8841,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -8883,13 +8873,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أوراق جرجير طازجة مخفوقة بالحليب الطبيعي والعسل",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 50,
+    "basePrice": 60,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 50,
+        "price": 60,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -8899,7 +8889,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -8911,7 +8901,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8919,7 +8909,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8927,7 +8917,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8935,7 +8925,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8943,7 +8933,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8951,7 +8941,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8959,7 +8949,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8967,7 +8957,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -8975,7 +8965,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -9007,13 +8997,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "جرعة نشاط حيوية من الكيوي الفريش وعصير البرتقال",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 110,
+    "basePrice": 125,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -9023,7 +9013,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 210,
+        "price": 240,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -9035,7 +9025,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9043,7 +9033,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9051,7 +9041,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9059,7 +9049,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9067,7 +9057,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9075,7 +9065,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9083,7 +9073,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9091,7 +9081,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9099,7 +9089,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -9131,13 +9121,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج استوائي نشط من الكيوي والأناناس المنعش",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 110,
+    "basePrice": 125,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -9147,7 +9137,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 210,
+        "price": 240,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -9159,7 +9149,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9167,7 +9157,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9175,7 +9165,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9183,7 +9173,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9191,7 +9181,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9199,7 +9189,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9207,7 +9197,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9215,7 +9205,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9223,7 +9213,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -9255,13 +9245,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أناناس طبيعي معصور مع البرتقال الطازج",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 110,
+    "basePrice": 125,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -9271,7 +9261,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 210,
+        "price": 240,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -9283,7 +9273,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9291,7 +9281,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9299,7 +9289,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9307,7 +9297,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9315,7 +9305,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9323,7 +9313,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9331,7 +9321,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9339,7 +9329,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9347,7 +9337,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -9379,13 +9369,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "برتقال طبيعي مع الزنجبيل الحار لتعزيز النشاط والدفء",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 80,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 80,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -9395,7 +9385,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 150,
+        "price": 175,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -9407,7 +9397,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9415,7 +9405,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9423,7 +9413,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9431,7 +9421,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9439,7 +9429,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9447,7 +9437,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9455,7 +9445,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9463,7 +9453,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9471,7 +9461,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -9503,13 +9493,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ليمون بلدي مع زنجبيل طازج لانتعاش وتنقية الجسم",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 85,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -9519,7 +9509,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 175,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -9531,7 +9521,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9539,7 +9529,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9547,7 +9537,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9555,7 +9545,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9563,7 +9553,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9571,7 +9561,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9579,7 +9569,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9587,7 +9577,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9595,7 +9585,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -9627,13 +9617,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "خلطة حمضية جبارة من البرتقال والليمون والجوافة والكيوي والعسل",
     "categorySlug": "energy-world",
     "categoryNameAr": "عالم الطاقة",
-    "basePrice": 80,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 80,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -9643,7 +9633,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "isDefault": false,
         "availability": "available",
@@ -9655,7 +9645,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9663,7 +9653,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9671,7 +9661,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9679,7 +9669,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9687,7 +9677,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9695,7 +9685,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9703,7 +9693,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9711,7 +9701,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9719,7 +9709,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -9752,13 +9742,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كأس كوكتيل من قطع الفواكه المشكلة مع عصير طبيعي",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 60,
+    "basePrice": 70,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "طبق قياسي",
         "nameEn": "Standard Plate",
-        "price": 60,
+        "price": 70,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -9770,7 +9760,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9778,7 +9768,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9786,7 +9776,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9794,7 +9784,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9802,7 +9792,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9810,7 +9800,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9818,7 +9808,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9826,7 +9816,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9834,7 +9824,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -9868,13 +9858,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كوكتيل فواكه طازج مغطى ببولة آيس كريم فانيليا وصلصة فواكه",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "طبق قياسي",
         "nameEn": "Standard Plate",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -9886,7 +9876,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9894,7 +9884,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9902,7 +9892,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9910,7 +9900,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9918,7 +9908,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9926,7 +9916,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9934,7 +9924,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9942,7 +9932,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -9950,7 +9940,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -9983,13 +9973,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "طبق غني بقطع التفاح والموز والمانجو والكانتالوب والفراولة",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "طبق قياسي",
         "nameEn": "Standard Plate",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -10001,7 +9991,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10009,7 +9999,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10017,7 +10007,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10025,7 +10015,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10033,7 +10023,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10041,7 +10031,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10049,7 +10039,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10057,7 +10047,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10065,7 +10055,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -10099,13 +10089,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سلطة فواكه مشكلة تعلوها بولات آيس كريم طبيعي",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "طبق قياسي",
         "nameEn": "Standard Plate",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -10117,7 +10107,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10125,7 +10115,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10133,7 +10123,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10141,7 +10131,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10149,7 +10139,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10157,7 +10147,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10165,7 +10155,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10173,7 +10163,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10181,7 +10171,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -10214,13 +10204,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج القنبلة الشهير من فواكه مقطعة مع عصير مانجو وبسبوسة وقشطة",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "طبق قياسي",
         "nameEn": "Standard Plate",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -10232,7 +10222,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10240,7 +10230,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10248,7 +10238,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10256,7 +10246,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10264,7 +10254,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10272,7 +10262,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10280,7 +10270,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10288,7 +10278,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10296,7 +10286,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -10330,13 +10320,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قنبلة الحجم الملكي مع مكسرات محمصة وقشطة بلدي وآيس كريم",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 140,
+    "basePrice": 160,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "طبق قياسي",
         "nameEn": "Standard Plate",
-        "price": 140,
+        "price": 160,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -10348,7 +10338,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10356,7 +10346,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10364,7 +10354,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10372,7 +10362,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10380,7 +10370,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10388,7 +10378,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10396,7 +10386,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10404,7 +10394,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10412,7 +10402,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -10446,16 +10436,16 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قطع كيوي فريش مقطعة مكعبات طازجة بالملعقة",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 150,
+    "basePrice": 0,
     "sizes": [
       {
-        "id": "regular",
-        "nameAr": "طبق قياسي",
-        "nameEn": "Standard Plate",
-        "price": 150,
-        "volumeLabel": "L",
+        "id": "seasonal",
+        "nameAr": "حسب الموسم",
+        "nameEn": "Seasonal",
+        "price": 0,
+        "volumeLabel": "موسمي",
         "isDefault": true,
-        "availability": "available",
+        "availability": "unavailable",
         "extractionStatus": "verified"
       }
     ],
@@ -10464,7 +10454,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10472,7 +10462,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10480,7 +10470,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10488,7 +10478,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10496,7 +10486,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10504,7 +10494,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10512,7 +10502,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10520,7 +10510,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10528,7 +10518,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -10551,7 +10541,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     },
     "verifiedFromAsset": "raw_assets/843591924_122230952102500364_3712706342241472189_n.jpg",
     "extractionStatus": "verified",
-    "availability": "available"
+    "availability": "unavailable"
   },
   {
     "id": "fs-8",
@@ -10561,13 +10551,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قطع بطيخ أحمر مكعبات مثلجة وخالية من البذور",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 60,
+    "basePrice": 70,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "طبق قياسي",
         "nameEn": "Standard Plate",
-        "price": 60,
+        "price": 70,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -10579,7 +10569,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10587,7 +10577,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10595,7 +10585,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10603,7 +10593,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10611,7 +10601,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10619,7 +10609,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10627,7 +10617,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10635,7 +10625,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10643,7 +10633,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -10676,13 +10666,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موز مقطع ومتبل بالعسل والقشطة والشوكولاتة والمكسرات",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "طبق قياسي",
         "nameEn": "Standard Plate",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -10694,7 +10684,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10702,7 +10692,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10710,7 +10700,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10718,7 +10708,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10726,7 +10716,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10734,7 +10724,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10742,7 +10732,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10750,7 +10740,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10758,7 +10748,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -10791,13 +10781,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "تشكيلة متوازنة من مكعبات الفواكه الموسمية الطازجة",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "طبق قياسي",
         "nameEn": "Standard Plate",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -10809,7 +10799,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10817,7 +10807,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10825,7 +10815,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10833,7 +10823,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10841,7 +10831,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10849,7 +10839,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10857,7 +10847,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10865,7 +10855,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10873,7 +10863,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -10906,16 +10896,16 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أناناس طبيعي مقطع مكعبات متوفر حسب الموسم",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 120,
+    "basePrice": 0,
     "sizes": [
       {
-        "id": "regular",
-        "nameAr": "طبق قياسي",
-        "nameEn": "Standard Plate",
-        "price": 120,
-        "volumeLabel": "L",
+        "id": "seasonal",
+        "nameAr": "حسب الموسم",
+        "nameEn": "Seasonal",
+        "price": 0,
+        "volumeLabel": "موسمي",
         "isDefault": true,
-        "availability": "available",
+        "availability": "unavailable",
         "extractionStatus": "verified"
       }
     ],
@@ -10924,7 +10914,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10932,7 +10922,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10940,7 +10930,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10948,7 +10938,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10956,7 +10946,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10964,7 +10954,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10972,7 +10962,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10980,7 +10970,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -10988,7 +10978,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -11011,7 +11001,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     },
     "verifiedFromAsset": "raw_assets/843591924_122230952102500364_3712706342241472189_n.jpg",
     "extractionStatus": "needs_review",
-    "availability": "available"
+    "availability": "unavailable"
   },
   {
     "id": "fs-12",
@@ -11021,16 +11011,16 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "حبوب رمان طازجة مفروطة بالملعقة متوفرة حسب الموسم",
     "categorySlug": "fruit-salad",
     "categoryNameAr": "فروت سالاد فروتيلا",
-    "basePrice": 70,
+    "basePrice": 0,
     "sizes": [
       {
-        "id": "regular",
-        "nameAr": "طبق قياسي",
-        "nameEn": "Standard Plate",
-        "price": 70,
-        "volumeLabel": "L",
+        "id": "seasonal",
+        "nameAr": "حسب الموسم",
+        "nameEn": "Seasonal",
+        "price": 0,
+        "volumeLabel": "موسمي",
         "isDefault": true,
-        "availability": "available",
+        "availability": "unavailable",
         "extractionStatus": "verified"
       }
     ],
@@ -11039,7 +11029,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11047,7 +11037,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11055,7 +11045,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11063,7 +11053,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11071,7 +11061,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11079,7 +11069,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11087,7 +11077,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11095,7 +11085,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11103,7 +11093,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -11126,7 +11116,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     },
     "verifiedFromAsset": "raw_assets/843591924_122230952102500364_3712706342241472189_n.jpg",
     "extractionStatus": "needs_review",
-    "availability": "available"
+    "availability": "unavailable"
   },
   {
     "id": "ch-1",
@@ -11136,13 +11126,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "بسكويت أوريو أصلي مخفوق بالحليب والآيس كريم والشوكولاتة",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 95,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -11154,7 +11144,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11162,7 +11152,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11170,7 +11160,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11178,7 +11168,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11186,7 +11176,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11194,7 +11184,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11202,7 +11192,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11210,7 +11200,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11218,7 +11208,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -11253,13 +11243,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "بسكويت بوريو المصري الكلاسيكي بالحليب وصوص الشوكولاتة",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 95,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -11271,7 +11261,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11279,7 +11269,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11287,7 +11277,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11295,7 +11285,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11303,7 +11293,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11311,7 +11301,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11319,7 +11309,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11327,7 +11317,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11335,7 +11325,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -11369,13 +11359,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "شوكولاتة جلاكسي الناعمة المذابة في الحليب والآيس كريم",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -11387,7 +11377,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11395,7 +11385,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11403,7 +11393,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11411,7 +11401,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11419,7 +11409,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11427,7 +11417,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11435,7 +11425,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11443,7 +11433,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11451,7 +11441,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -11485,13 +11475,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كعك التوينكز الكريمة اللذيذ ممزوج بالحليب والآيس كريم",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 95,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -11503,7 +11493,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11511,7 +11501,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11519,7 +11509,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11527,7 +11517,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11535,7 +11525,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11543,7 +11533,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11551,7 +11541,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11559,7 +11549,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11567,7 +11557,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -11601,13 +11591,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كعك الهوهوز المغطى بالشوكولاتة ومخفوق بالكريمة",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 95,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -11619,7 +11609,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11627,7 +11617,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11635,7 +11625,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11643,7 +11633,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11651,7 +11641,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11659,7 +11649,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11667,7 +11657,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11675,7 +11665,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11683,7 +11673,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -11717,13 +11707,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "سنيكرز غنية بالفول السوداني والكراميل والشوكولاتة",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -11735,7 +11725,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11743,7 +11733,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11751,7 +11741,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11759,7 +11749,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11767,7 +11757,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11775,7 +11765,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11783,7 +11773,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11791,7 +11781,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11799,7 +11789,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -11833,13 +11823,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "شوكولاتة مارس بنوجتها المميزة والكراميل السائل",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -11851,7 +11841,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11859,7 +11849,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11867,7 +11857,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11875,7 +11865,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11883,7 +11873,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11891,7 +11881,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11899,7 +11889,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11907,7 +11897,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11915,7 +11905,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -11949,13 +11939,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كرات مالتيزرز المقرمشة بالحليب والشوكولاتة الغنية",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -11967,7 +11957,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11975,7 +11965,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11983,7 +11973,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11991,7 +11981,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -11999,7 +11989,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12007,7 +11997,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12015,7 +12005,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12023,7 +12013,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12031,7 +12021,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -12065,13 +12055,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أصابع تويكس البسكويت والكراميل والشوكولاتة المخفوقة",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -12083,7 +12073,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12091,7 +12081,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12099,7 +12089,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12107,7 +12097,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12115,7 +12105,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12123,7 +12113,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12131,7 +12121,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12139,7 +12129,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12147,7 +12137,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -12181,13 +12171,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "شوكولاتة كادبوري الإنجليزية الأصلية الغنية بالحليب",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -12199,7 +12189,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12207,7 +12197,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12215,7 +12205,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12223,7 +12213,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12231,7 +12221,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12239,7 +12229,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12247,7 +12237,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12255,7 +12245,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12263,7 +12253,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -12297,13 +12287,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أصابع ويفر كيت كات المقرمشة بالشوكولاتة والآيس كريم",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -12315,7 +12305,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12323,7 +12313,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12331,7 +12321,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12339,7 +12329,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12347,7 +12337,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12355,7 +12345,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12363,7 +12353,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12371,7 +12361,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12379,7 +12369,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -12413,13 +12403,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "شوكولاتة فيريرو روشيه بالبندق المحمص وصلصة البندق",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 150,
+    "basePrice": 175,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 150,
+        "price": 175,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -12431,7 +12421,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12439,7 +12429,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12447,7 +12437,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12455,7 +12445,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12463,7 +12453,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12471,7 +12461,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12479,7 +12469,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12487,7 +12477,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12495,7 +12485,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -12530,13 +12520,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "شوكولاتة كيندر بوينو بكريمة البندق الإيطالية اللذيذة",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 150,
+    "basePrice": 175,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 150,
+        "price": 175,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -12548,7 +12538,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12556,7 +12546,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12564,7 +12554,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12572,7 +12562,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12580,7 +12570,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12588,7 +12578,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12596,7 +12586,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12604,7 +12594,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12612,7 +12602,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -12647,13 +12637,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أوريو مضاعف مع قطع بسكويت مقرمشة وصوص شوكولاتة كثيف",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 140,
+    "basePrice": 165,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 140,
+        "price": 165,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -12665,7 +12655,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12673,7 +12663,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12681,7 +12671,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12689,7 +12679,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12697,7 +12687,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12705,7 +12695,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12713,7 +12703,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12721,7 +12711,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12729,7 +12719,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -12763,13 +12753,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "بوريو بحجم سوبر ومضاعف القطع والكريمة",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 140,
+    "basePrice": 165,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 140,
+        "price": 165,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -12781,7 +12771,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12789,7 +12779,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12797,7 +12787,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12805,7 +12795,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12813,7 +12803,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12821,7 +12811,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12829,7 +12819,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12837,7 +12827,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12845,7 +12835,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -12879,13 +12869,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "توينكز مضاعف الحجم مع صوص كراميل وكريمة مخفوقة",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 140,
+    "basePrice": 165,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 140,
+        "price": 165,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -12897,7 +12887,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12905,7 +12895,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12913,7 +12903,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12921,7 +12911,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12929,7 +12919,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12937,7 +12927,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12945,7 +12935,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12953,7 +12943,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -12961,7 +12951,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -12995,13 +12985,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "هوهوز مضاعف مع صوص شوكولاتة كينج",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 140,
+    "basePrice": 165,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 140,
+        "price": 165,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -13013,7 +13003,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13021,7 +13011,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13029,7 +13019,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13037,7 +13027,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13045,7 +13035,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13053,7 +13043,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13061,7 +13051,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13069,7 +13059,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13077,7 +13067,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -13111,13 +13101,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج أسطوري يجمع 3 أنواع شوكولاتة عالمية مع الآيس كريم",
     "categorySlug": "chocolate-lovers",
     "categoryNameAr": "عشاق الشوكولاتة",
-    "basePrice": 150,
+    "basePrice": 175,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس شوكولاتة L",
         "nameEn": "Chocolate Cup L",
-        "price": 150,
+        "price": 175,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -13129,7 +13119,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13137,7 +13127,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13145,7 +13135,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13153,7 +13143,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13161,7 +13151,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13169,7 +13159,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13177,7 +13167,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13185,7 +13175,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13193,7 +13183,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -13228,13 +13218,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كاجو محمص فاخر مخفوق بالحليب واختيارك من الفانيليا أو الشوكولاتة",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 130,
+    "basePrice": 155,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس مكسرات L",
         "nameEn": "Standard L",
-        "price": 130,
+        "price": 155,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -13246,7 +13236,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13254,7 +13244,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13262,7 +13252,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13270,7 +13260,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13278,7 +13268,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13286,7 +13276,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13294,7 +13284,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13302,7 +13292,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13310,7 +13300,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -13343,13 +13333,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "بندق بلدي محمص مخفوق بالحليب ونكهة غنية",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 130,
+    "basePrice": 155,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس مكسرات L",
         "nameEn": "Standard L",
-        "price": 130,
+        "price": 155,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -13361,7 +13351,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13369,7 +13359,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13377,7 +13367,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13385,7 +13375,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13393,7 +13383,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13401,7 +13391,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13409,7 +13399,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13417,7 +13407,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13425,7 +13415,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -13457,13 +13447,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "لوز محمص غني بالبروتين مخفوق بالحليب والآيس كريم",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 130,
+    "basePrice": 155,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس مكسرات L",
         "nameEn": "Standard L",
-        "price": 130,
+        "price": 155,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -13475,7 +13465,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13483,7 +13473,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13491,7 +13481,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13499,7 +13489,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13507,7 +13497,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13515,7 +13505,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13523,7 +13513,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13531,7 +13521,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13539,7 +13529,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -13571,13 +13561,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "فول سوداني محمص بنكهة زبدة الفول السوداني اللذيذة",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس مكسرات L",
         "nameEn": "Standard L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -13589,7 +13579,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13597,7 +13587,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13605,7 +13595,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13613,7 +13603,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13621,7 +13611,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13629,7 +13619,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13637,7 +13627,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13645,7 +13635,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13653,7 +13643,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -13685,13 +13675,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مشروب جوز الهند الاستوائي الناعم بالفانيليا أو الشوكولاتة",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس مكسرات L",
         "nameEn": "Standard L",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -13703,7 +13693,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13711,7 +13701,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13719,7 +13709,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13727,7 +13717,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13735,7 +13725,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13743,7 +13733,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13751,7 +13741,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13759,7 +13749,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13767,7 +13757,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -13799,13 +13789,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "زبادي بلدي طازج مخفوق بعسل النحل الصافي المغذي",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -13815,7 +13805,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 140,
+        "price": 165,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -13826,7 +13816,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13834,7 +13824,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13842,7 +13832,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13850,7 +13840,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13858,7 +13848,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13866,7 +13856,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13874,7 +13864,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13882,7 +13872,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13890,7 +13880,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -13923,13 +13913,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "زبادي طبيعي مخفوق بالفواكه الطازجة من المانجو أو الفراولة",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -13939,7 +13929,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 150,
+        "price": 175,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -13950,7 +13940,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13958,7 +13948,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13966,7 +13956,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13974,7 +13964,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13982,7 +13972,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13990,7 +13980,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -13998,7 +13988,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14006,7 +13996,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14014,7 +14004,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -14046,13 +14036,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "زبادي مثلج مغطى بمكعبات الفواكه الطازجة والعسل",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -14062,7 +14052,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 170,
+        "price": 200,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -14073,7 +14063,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14081,7 +14071,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14089,7 +14079,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14097,7 +14087,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14105,7 +14095,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14113,7 +14103,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14121,7 +14111,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14129,7 +14119,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14137,7 +14127,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -14169,13 +14159,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "زبادي طبيعي ممزوج بالتوت البري المنعش",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -14185,7 +14175,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 195,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -14196,7 +14186,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14204,7 +14194,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14212,7 +14202,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14220,7 +14210,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14228,7 +14218,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14236,7 +14226,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14244,7 +14234,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14252,7 +14242,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14260,7 +14250,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -14292,13 +14282,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "زبادي طبيعي مغذٍ مخفوق بالكاجو الفاخر والعسل",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -14308,7 +14298,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 250,
+        "price": 290,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -14319,7 +14309,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14327,7 +14317,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14335,7 +14325,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14343,7 +14333,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14351,7 +14341,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14359,7 +14349,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14367,7 +14357,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14375,7 +14365,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14383,7 +14373,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -14416,13 +14406,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "توليفة من الفواكه والزبادي وعسل النحل الصافي",
     "categorySlug": "nuts-yogurt",
     "categoryNameAr": "عالم المكسرات والزبادي",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -14432,7 +14422,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 190,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -14443,7 +14433,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14451,7 +14441,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14459,7 +14449,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14467,7 +14457,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14475,7 +14465,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14483,7 +14473,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14491,7 +14481,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14499,7 +14489,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14507,7 +14497,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -14539,13 +14529,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك كلاسيكي كثيف بآيس كريم الفانيليا الطبيعي",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -14555,7 +14545,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 150,
+        "price": 170,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -14566,7 +14556,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14574,7 +14564,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14582,7 +14572,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14590,7 +14580,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14598,7 +14588,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14606,7 +14596,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14614,7 +14604,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14622,7 +14612,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14630,7 +14620,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -14664,13 +14654,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك غني بالشوكولاتة البلجيكية والآيس كريم",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -14680,7 +14670,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 150,
+        "price": 170,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -14691,7 +14681,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14699,7 +14689,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14707,7 +14697,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14715,7 +14705,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14723,7 +14713,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14731,7 +14721,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14739,7 +14729,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14747,7 +14737,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14755,7 +14745,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -14789,13 +14779,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك مانجو استوائية طبيعية مخفوقة بالآيس كريم",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -14805,7 +14795,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -14816,7 +14806,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14824,7 +14814,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14832,7 +14822,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14840,7 +14830,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14848,7 +14838,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14856,7 +14846,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14864,7 +14854,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14872,7 +14862,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14880,7 +14870,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -14914,13 +14904,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك يجمع نكهة القهوة والشوكولاتة بالحليب",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -14930,7 +14920,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -14941,7 +14931,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14949,7 +14939,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14957,7 +14947,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14965,7 +14955,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14973,7 +14963,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14981,7 +14971,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14989,7 +14979,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -14997,7 +14987,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15005,7 +14995,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -15039,13 +15029,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك كريمي بصلصة الكراميل الغنية والآيس كريم",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -15055,7 +15045,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -15066,7 +15056,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15074,7 +15064,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15082,7 +15072,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15090,7 +15080,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15098,7 +15088,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15106,7 +15096,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15114,7 +15104,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15122,7 +15112,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15130,7 +15120,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -15164,13 +15154,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك الأوريو الأصلي مع فتات البسكويت المقرمش",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -15180,7 +15170,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -15191,7 +15181,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15199,7 +15189,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15207,7 +15197,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15215,7 +15205,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15223,7 +15213,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15231,7 +15221,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15239,7 +15229,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15247,7 +15237,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15255,7 +15245,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -15290,13 +15280,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك البوريو المصري الكلاسيكي اللذيذ",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -15306,7 +15296,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -15317,7 +15307,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15325,7 +15315,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15333,7 +15323,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15341,7 +15331,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15349,7 +15339,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15357,7 +15347,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15365,7 +15355,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15373,7 +15363,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15381,7 +15371,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -15415,13 +15405,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك التوت الأزرق المنعش بنكهة غنية وفاخرة",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -15431,7 +15421,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -15442,7 +15432,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15450,7 +15440,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15458,7 +15448,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15466,7 +15456,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15474,7 +15464,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15482,7 +15472,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15490,7 +15480,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15498,7 +15488,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15506,7 +15496,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -15540,13 +15530,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك زبدة اللوتس وبسكويت اللوتس المقرمش",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -15556,7 +15546,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -15567,7 +15557,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15575,7 +15565,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15583,7 +15573,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15591,7 +15581,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15599,7 +15589,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15607,7 +15597,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15615,7 +15605,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15623,7 +15613,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15631,7 +15621,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -15666,13 +15656,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "توليفة من التوت المشكل مع الحليب والآيس كريم",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -15682,7 +15672,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -15693,7 +15683,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15701,7 +15691,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15709,7 +15699,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15717,7 +15707,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15725,7 +15715,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15733,7 +15723,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15741,7 +15731,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15749,7 +15739,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15757,7 +15747,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -15791,13 +15781,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كعك توينكز مخفوق مع الحليب والآيس كريم بنعومة تامة",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -15807,7 +15797,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -15818,7 +15808,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15826,7 +15816,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15834,7 +15824,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15842,7 +15832,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15850,7 +15840,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15858,7 +15848,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15866,7 +15856,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15874,7 +15864,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15882,7 +15872,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -15916,13 +15906,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك الكيوي الطبيعي الحامض حلو المنعش",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -15932,7 +15922,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 190,
+        "price": 220,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -15943,7 +15933,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15951,7 +15941,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15959,7 +15949,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15967,7 +15957,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15975,7 +15965,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15983,7 +15973,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15991,7 +15981,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -15999,7 +15989,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16007,7 +15997,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -16041,13 +16031,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك التوت الأحمر بنكهة منعشة ولون وردي",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -16057,7 +16047,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -16068,7 +16058,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16076,7 +16066,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16084,7 +16074,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16092,7 +16082,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16100,7 +16090,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16108,7 +16098,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16116,7 +16106,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16124,7 +16114,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16132,7 +16122,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -16166,13 +16156,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك غارق بشوكولاتة النوتيلا الأصلية والبندق",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -16182,7 +16172,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 170,
+        "price": 190,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -16193,7 +16183,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16201,7 +16191,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16209,7 +16199,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16217,7 +16207,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16225,7 +16215,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16233,7 +16223,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16241,7 +16231,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16249,7 +16239,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16257,7 +16247,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -16292,13 +16282,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك الفستق الحلبي الفاخر مع صوص الفستق والآيس كريم",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 95,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -16308,7 +16298,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 190,
+        "price": 220,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -16319,7 +16309,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16327,7 +16317,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16335,7 +16325,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16343,7 +16333,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16351,7 +16341,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16359,7 +16349,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16367,7 +16357,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16375,7 +16365,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16383,7 +16373,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -16418,13 +16408,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "نكهة الطفولة المحبوبة من السيريلاك مع الحليب والآيس كريم",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -16434,7 +16424,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -16445,7 +16435,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16453,7 +16443,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16461,7 +16451,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16469,7 +16459,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16477,7 +16467,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16485,7 +16475,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16493,7 +16483,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16501,7 +16491,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16509,7 +16499,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -16543,13 +16533,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك الفراولة الفريش مع الآيس كريم الطبيعي",
     "categorySlug": "milkshakes",
     "categoryNameAr": "عالم الميلك شيك",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -16559,7 +16549,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -16570,7 +16560,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16578,7 +16568,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16586,7 +16576,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16594,7 +16584,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16602,7 +16592,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16610,7 +16600,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16618,7 +16608,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16626,7 +16616,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16634,7 +16624,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -16668,13 +16658,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أفوكادو طبيعي كريمي معصور طازج بدون إضافات",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 110,
+    "basePrice": 130,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 110,
+        "price": 130,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -16684,7 +16674,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 220,
+        "price": 250,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -16695,7 +16685,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16703,7 +16693,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16711,7 +16701,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16719,7 +16709,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16727,7 +16717,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16735,7 +16725,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16743,7 +16733,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16751,7 +16741,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16759,7 +16749,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -16794,13 +16784,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أفوكادو كريمي مخفوق باختيارك من الكاجو أو البندق أو اللوز المحمص",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 140,
+    "basePrice": 165,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 140,
+        "price": 165,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -16810,7 +16800,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 270,
+        "price": 310,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -16821,7 +16811,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16829,7 +16819,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16837,7 +16827,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16845,7 +16835,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16853,7 +16843,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16861,7 +16851,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16869,7 +16859,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16877,7 +16867,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16885,7 +16875,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -16920,13 +16910,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أفوكادو مخفوق بمزيج فاخر من الكاجو واللوز والبندق والعسل",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 140,
+    "basePrice": 165,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 140,
+        "price": 165,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -16936,7 +16926,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 270,
+        "price": 310,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -16947,7 +16937,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16955,7 +16945,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16963,7 +16953,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16971,7 +16961,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16979,7 +16969,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16987,7 +16977,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -16995,7 +16985,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17003,7 +16993,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17011,7 +17001,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -17047,13 +17037,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: أفوكادو، جرجير فريش، بلح، آيس كريم، عسل نحل جبلي",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -17063,7 +17053,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 230,
+        "price": 270,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -17074,7 +17064,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17082,7 +17072,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17090,7 +17080,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17098,7 +17088,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17106,7 +17096,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17114,7 +17104,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17122,7 +17112,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17130,7 +17120,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17138,7 +17128,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -17176,13 +17166,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أناناس طبيعي مخفوق بمكونات الطاقة والعسل والآيس كريم",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -17192,7 +17182,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 230,
+        "price": 270,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -17203,7 +17193,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17211,7 +17201,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17219,7 +17209,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17227,7 +17217,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17235,7 +17225,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17243,7 +17233,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17251,7 +17241,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17259,7 +17249,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17267,7 +17257,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -17302,13 +17292,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "خلطة الطاقة الطبيعية الكلاسيكية بالعسل والجرجير والمكسرات",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 70,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -17318,7 +17308,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 140,
+        "price": 165,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -17329,7 +17319,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17337,7 +17327,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17345,7 +17335,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17353,7 +17343,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17361,7 +17351,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17369,7 +17359,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17377,7 +17367,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17385,7 +17375,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17393,7 +17383,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -17428,13 +17418,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: أفوكادو، جرجير، كيوي، حلاوة طحينية، آيس كريم، عسل",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -17444,7 +17434,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 230,
+        "price": 270,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -17455,7 +17445,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17463,7 +17453,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17471,7 +17461,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17479,7 +17469,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17487,7 +17477,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17495,7 +17485,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17503,7 +17493,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17511,7 +17501,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17519,7 +17509,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -17558,13 +17548,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أفوكادو كريمي ممزوج بالكيوي الأخضر المنعش الغني بفيتامين سي",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -17574,7 +17564,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 250,
+        "price": 280,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -17585,7 +17575,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17593,7 +17583,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17601,7 +17591,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17609,7 +17599,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17617,7 +17607,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17625,7 +17615,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17633,7 +17623,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17641,7 +17631,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17649,7 +17639,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -17684,13 +17674,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج الأفوكادو الدسم مع حلاوة المانجو الاستوائية",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 110,
+    "basePrice": 130,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 110,
+        "price": 130,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -17700,7 +17690,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 210,
+        "price": 245,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -17711,7 +17701,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17719,7 +17709,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17727,7 +17717,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17735,7 +17725,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17743,7 +17733,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17751,7 +17741,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17759,7 +17749,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17767,7 +17757,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17775,7 +17765,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -17810,13 +17800,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أفوكادو مع التمر واللبن وعسل النحل لطاقة تدوم طويلاً",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 110,
+    "basePrice": 130,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 110,
+        "price": 130,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -17826,7 +17816,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 210,
+        "price": 245,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -17837,7 +17827,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17845,7 +17835,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17853,7 +17843,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17861,7 +17851,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17869,7 +17859,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17877,7 +17867,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17885,7 +17875,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17893,7 +17883,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17901,7 +17891,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -17936,13 +17926,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أفوكادو مع زبادي طبيعي وعسل نحل صافٍ لوجبة خفيفة وصحية",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -17952,7 +17942,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 220,
+        "price": 250,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -17963,7 +17953,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17971,7 +17961,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17979,7 +17969,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17987,7 +17977,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -17995,7 +17985,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18003,7 +17993,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18011,7 +18001,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18019,7 +18009,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18027,7 +18017,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -18062,13 +18052,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عصير أفوكادو كريمي يعلوه مكعبات الفواكه الطازجة والمكسرات",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -18089,7 +18079,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18097,7 +18087,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18105,7 +18095,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18113,7 +18103,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18121,7 +18111,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18129,7 +18119,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18137,7 +18127,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18145,7 +18135,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18153,7 +18143,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -18188,13 +18178,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "خلطة تراثية مقوية من التمر وأوراق الجرجير وعسل النحل الصافي",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 65,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 65,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -18204,7 +18194,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 160,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -18215,7 +18205,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18223,7 +18213,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18231,7 +18221,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18239,7 +18229,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18247,7 +18237,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18255,7 +18245,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18263,7 +18253,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18271,7 +18261,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18279,7 +18269,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -18314,13 +18304,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: كاجو، بندق، لوز، آيس كريم، حلاوة طحينية، عسل جبلي حر",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 150,
+    "basePrice": 175,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 150,
+        "price": 175,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -18330,7 +18320,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 290,
+        "price": 340,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -18341,7 +18331,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18349,7 +18339,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18357,7 +18347,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18365,7 +18355,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18373,7 +18363,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18381,7 +18371,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18389,7 +18379,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18397,7 +18387,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18405,7 +18395,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -18445,13 +18435,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: سوبيا طبيعي، مانجو، فانيليا مثلجة",
     "categorySlug": "forest-feedings",
     "categoryNameAr": "رضعات الغابة",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس رضعة الغابة",
         "nameEn": "Forest Cup",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -18463,7 +18453,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18471,7 +18461,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18479,7 +18469,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18487,7 +18477,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18495,7 +18485,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18503,7 +18493,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18511,7 +18501,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18519,7 +18509,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18527,7 +18517,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -18562,13 +18552,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: سوبيا طبيعي، مانجو، موز بلدي",
     "categorySlug": "forest-feedings",
     "categoryNameAr": "رضعات الغابة",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس رضعة الغابة",
         "nameEn": "Forest Cup",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -18580,7 +18570,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18588,7 +18578,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18596,7 +18586,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18604,7 +18594,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18612,7 +18602,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18620,7 +18610,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18628,7 +18618,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18636,7 +18626,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18644,7 +18634,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -18678,13 +18668,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: سوبيا طبيعي، شوكولاتة ناعمة، فانيليا",
     "categorySlug": "forest-feedings",
     "categoryNameAr": "رضعات الغابة",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس رضعة الغابة",
         "nameEn": "Forest Cup",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -18696,7 +18686,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18704,7 +18694,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18712,7 +18702,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18720,7 +18710,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18728,7 +18718,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18736,7 +18726,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18744,7 +18734,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18752,7 +18742,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18760,7 +18750,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -18794,13 +18784,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: سوبيا طبيعي، فراولة فريش، فانيليا",
     "categorySlug": "forest-feedings",
     "categoryNameAr": "رضعات الغابة",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس رضعة الغابة",
         "nameEn": "Forest Cup",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -18812,7 +18802,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18820,7 +18810,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18828,7 +18818,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18836,7 +18826,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18844,7 +18834,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18852,7 +18842,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18860,7 +18850,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18868,7 +18858,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18876,7 +18866,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -18911,13 +18901,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: سوبيا طبيعي، كانتالوب فريش، فانيليا",
     "categorySlug": "forest-feedings",
     "categoryNameAr": "رضعات الغابة",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس رضعة الغابة",
         "nameEn": "Forest Cup",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -18929,7 +18919,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18937,7 +18927,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18945,7 +18935,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18953,7 +18943,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18961,7 +18951,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18969,7 +18959,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18977,7 +18967,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18985,7 +18975,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -18993,7 +18983,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -19027,13 +19017,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: سوبيا طبيعي، بلح طازج، لبن حليب",
     "categorySlug": "forest-feedings",
     "categoryNameAr": "رضعات الغابة",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس رضعة الغابة",
         "nameEn": "Forest Cup",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -19045,7 +19035,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19053,7 +19043,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19061,7 +19051,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19069,7 +19059,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19077,7 +19067,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19085,7 +19075,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19093,7 +19083,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19101,7 +19091,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19109,7 +19099,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -19143,13 +19133,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: سوبيا طبيعي، موز فريش، فانيليا مخفوقة",
     "categorySlug": "forest-feedings",
     "categoryNameAr": "رضعات الغابة",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس رضعة الغابة",
         "nameEn": "Forest Cup",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -19161,7 +19151,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19169,7 +19159,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19177,7 +19167,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19185,7 +19175,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19193,7 +19183,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19201,7 +19191,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19209,7 +19199,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19217,7 +19207,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19225,7 +19215,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -19259,13 +19249,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: فراولة، موز، زبادي، آيس كريم فانيليا",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -19275,7 +19265,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -19286,7 +19276,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19294,7 +19284,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19302,7 +19292,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19310,7 +19300,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19318,7 +19308,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19326,7 +19316,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19334,7 +19324,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19342,7 +19332,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19350,7 +19340,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -19386,13 +19376,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: مانجو، موز، بلح طازج، آيس كريم",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -19402,7 +19392,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -19413,7 +19403,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19421,7 +19411,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19429,7 +19419,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19437,7 +19427,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19445,7 +19435,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19453,7 +19443,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19461,7 +19451,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19469,7 +19459,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19477,7 +19467,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -19512,13 +19502,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: مانجو، فراولة، آيس كريم فانيليا بلون مبهج",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -19528,7 +19518,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -19539,7 +19529,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19547,7 +19537,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19555,7 +19545,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19563,7 +19553,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19571,7 +19561,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19579,7 +19569,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19587,7 +19577,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19595,7 +19585,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19603,7 +19593,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -19638,13 +19628,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: موز، شوكولاتة سائلة، بسكويت بوريو، لبن",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -19654,7 +19644,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -19665,7 +19655,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19673,7 +19663,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19681,7 +19671,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19689,7 +19679,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19697,7 +19687,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19705,7 +19695,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19713,7 +19703,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19721,7 +19711,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19729,7 +19719,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -19764,13 +19754,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: موز، فراولة، آيس كريم فانيليا",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -19780,7 +19770,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -19791,7 +19781,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19799,7 +19789,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19807,7 +19797,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19815,7 +19805,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19823,7 +19813,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19831,7 +19821,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19839,7 +19829,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19847,7 +19837,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19855,7 +19845,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -19889,13 +19879,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: مانجو، موز، فراولة، آيس كريم",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -19905,7 +19895,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -19916,7 +19906,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19924,7 +19914,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19932,7 +19922,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19940,7 +19930,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19948,7 +19938,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19956,7 +19946,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19964,7 +19954,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19972,7 +19962,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -19980,7 +19970,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -20015,13 +20005,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: فراولة، أناناس استوائي، آيس كريم",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 85,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -20031,7 +20021,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -20042,7 +20032,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20050,7 +20040,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20058,7 +20048,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20066,7 +20056,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20074,7 +20064,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20082,7 +20072,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20090,7 +20080,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20098,7 +20088,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20106,7 +20096,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -20141,13 +20131,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: أناناس، موز، مانجو، آيس كريم",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 85,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -20157,7 +20147,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -20168,7 +20158,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20176,7 +20166,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20184,7 +20174,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20192,7 +20182,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20200,7 +20190,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20208,7 +20198,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20216,7 +20206,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20224,7 +20214,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20232,7 +20222,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -20267,13 +20257,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: أناناس، تفاح أخضر، خوخ سكري",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 85,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -20283,7 +20273,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -20294,7 +20284,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20302,7 +20292,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20310,7 +20300,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20318,7 +20308,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20326,7 +20316,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20334,7 +20324,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20342,7 +20332,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20350,7 +20340,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20358,7 +20348,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -20393,13 +20383,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: أناناس، برتقال، حليب جوز هند استوائي",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 85,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -20409,7 +20399,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -20420,7 +20410,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20428,7 +20418,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20436,7 +20426,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20444,7 +20434,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20452,7 +20442,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20460,7 +20450,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20468,7 +20458,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20476,7 +20466,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20484,7 +20474,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -20518,13 +20508,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: أناناس، مانجو، آيس كريم فانيليا",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 85,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 85,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -20534,7 +20524,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 160,
+        "price": 185,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -20545,7 +20535,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20553,7 +20543,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20561,7 +20551,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20569,7 +20559,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20577,7 +20567,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20585,7 +20575,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20593,7 +20583,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20601,7 +20591,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20609,7 +20599,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -20643,13 +20633,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: برتقال، جوافة، ليمون، عسل نحل طبيعي",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -20659,7 +20649,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 155,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -20670,7 +20660,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20678,7 +20668,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20686,7 +20676,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20694,7 +20684,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20702,7 +20692,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20710,7 +20700,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20718,7 +20708,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20726,7 +20716,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20734,7 +20724,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -20769,13 +20759,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: ميكسات فواكه بيوريه ثقيل مع قطع فواكه ملموسة",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -20785,7 +20775,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 155,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -20796,7 +20786,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20804,7 +20794,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20812,7 +20802,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20820,7 +20810,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20828,7 +20818,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20836,7 +20826,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20844,7 +20834,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20852,7 +20842,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20860,7 +20850,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -20893,13 +20883,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: تفاح، بلح، كيوي، لبن طبيعي",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -20909,7 +20899,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 140,
+        "price": 160,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -20920,7 +20910,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20928,7 +20918,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20936,7 +20926,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20944,7 +20934,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20952,7 +20942,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20960,7 +20950,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20968,7 +20958,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20976,7 +20966,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -20984,7 +20974,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -21019,13 +21009,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "المكونات: بلح طازج، موز، لبن حليب، آيس كريم",
     "categorySlug": "fruitella-mixes",
     "categoryNameAr": "ميكسات فروتيلا",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -21035,7 +21025,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 140,
+        "price": 160,
         "volumeLabel": "1L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -21046,7 +21036,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21054,7 +21044,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21062,7 +21052,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21070,7 +21060,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21078,7 +21068,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21086,7 +21076,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21094,7 +21084,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21102,7 +21092,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21110,7 +21100,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -21163,7 +21153,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21171,7 +21161,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21179,7 +21169,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21187,7 +21177,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21195,7 +21185,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21203,7 +21193,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21211,7 +21201,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21219,7 +21209,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21227,7 +21217,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -21279,7 +21269,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21287,7 +21277,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21295,7 +21285,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21303,7 +21293,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21311,7 +21301,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21319,7 +21309,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21327,7 +21317,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21335,7 +21325,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21343,7 +21333,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -21377,13 +21367,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ثلاث بولات آيس كريم طبيعي مثلج بنكهات متنوعة",
     "categorySlug": "ice-cream",
     "categoryNameAr": "عالم الآيس كريم",
-    "basePrice": 80,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة آيس كريم",
         "nameEn": "Ice Cream Serving",
-        "price": 80,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -21395,7 +21385,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21403,7 +21393,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21411,7 +21401,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21419,7 +21409,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21427,7 +21417,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21435,7 +21425,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21443,7 +21433,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21451,7 +21441,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21459,7 +21449,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -21494,13 +21484,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "طبق فتة الآيس كريم الشهير مع قطع الكيك والصلصات والمكسرات",
     "categorySlug": "ice-cream",
     "categoryNameAr": "عالم الآيس كريم",
-    "basePrice": 120,
+    "basePrice": 145,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة آيس كريم",
         "nameEn": "Ice Cream Serving",
-        "price": 120,
+        "price": 145,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -21512,7 +21502,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21520,7 +21510,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21528,7 +21518,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21536,7 +21526,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21544,7 +21534,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21552,7 +21542,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21560,7 +21550,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21568,7 +21558,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21576,7 +21566,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -21611,13 +21601,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "صنداي آيس كريم على الطريقة الأمريكية مع الكريمة المخفوقة وصلصة الفدج",
     "categorySlug": "ice-cream",
     "categoryNameAr": "عالم الآيس كريم",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة آيس كريم",
         "nameEn": "Ice Cream Serving",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -21629,7 +21619,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21637,7 +21627,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21645,7 +21635,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21653,7 +21643,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21661,7 +21651,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21669,7 +21659,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21677,7 +21667,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21685,7 +21675,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21693,7 +21683,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -21727,13 +21717,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كأس عملاق من تشكيلة الآيس كريم والفواكه والبسكويت والشوكولاتة",
     "categorySlug": "ice-cream",
     "categoryNameAr": "عالم الآيس كريم",
-    "basePrice": 140,
+    "basePrice": 155,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة آيس كريم",
         "nameEn": "Ice Cream Serving",
-        "price": 140,
+        "price": 155,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -21745,7 +21735,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21753,7 +21743,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21761,7 +21751,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21769,7 +21759,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21777,7 +21767,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21785,7 +21775,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21793,7 +21783,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21801,7 +21791,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21809,7 +21799,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -21844,13 +21834,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "طبق عرايسي آيس كريم غني بالقشطة والمكسرات والعسل والفواكه",
     "categorySlug": "ice-cream",
     "categoryNameAr": "عالم الآيس كريم",
-    "basePrice": 140,
+    "basePrice": 155,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة آيس كريم",
         "nameEn": "Ice Cream Serving",
-        "price": 140,
+        "price": 155,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -21862,7 +21852,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21870,7 +21860,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21878,7 +21868,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21886,7 +21876,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21894,7 +21884,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21902,7 +21892,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21910,7 +21900,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21918,7 +21908,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21926,7 +21916,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -21961,13 +21951,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "صودا فوارة منعشة بالليمون والنعناع الفريش وسيرب التوت الأزرق",
     "categorySlug": "mojito-world",
     "categoryNameAr": "عالم الموخيتو",
-    "basePrice": 75,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس موخيتو L",
         "nameEn": "Mojito Cup L",
-        "price": 75,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -21979,7 +21969,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21987,7 +21977,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -21995,7 +21985,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22003,7 +21993,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22011,7 +22001,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22019,7 +22009,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22027,7 +22017,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22035,7 +22025,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22043,7 +22033,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -22079,13 +22069,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موخيتو التوت الأحمر بنكهة حامضة منعشة مع الثلج المجروش",
     "categorySlug": "mojito-world",
     "categoryNameAr": "عالم الموخيتو",
-    "basePrice": 75,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس موخيتو L",
         "nameEn": "Mojito Cup L",
-        "price": 75,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -22097,7 +22087,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22105,7 +22095,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22113,7 +22103,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22121,7 +22111,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22129,7 +22119,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22137,7 +22127,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22145,7 +22135,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22153,7 +22143,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22161,7 +22151,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -22196,13 +22186,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "فراولة فريش مقطعة مع النعناع والليمون والصودا المثلجة",
     "categorySlug": "mojito-world",
     "categoryNameAr": "عالم الموخيتو",
-    "basePrice": 75,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس موخيتو L",
         "nameEn": "Mojito Cup L",
-        "price": 75,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -22214,7 +22204,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22222,7 +22212,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22230,7 +22220,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22238,7 +22228,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22246,7 +22236,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22254,7 +22244,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22262,7 +22252,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22270,7 +22260,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22278,7 +22268,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -22313,13 +22303,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "نكهة التفاح الأخضر المقرمش مع أوراق النعناع والليمون الفوار",
     "categorySlug": "mojito-world",
     "categoryNameAr": "عالم الموخيتو",
-    "basePrice": 75,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس موخيتو L",
         "nameEn": "Mojito Cup L",
-        "price": 75,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -22331,7 +22321,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22339,7 +22329,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22347,7 +22337,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22355,7 +22345,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22363,7 +22353,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22371,7 +22361,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22379,7 +22369,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22387,7 +22377,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22395,7 +22385,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -22431,13 +22421,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "الموخيتو الكلاسيكي العالمي بشرائح الليمون وأوراق النعناع والصودا",
     "categorySlug": "mojito-world",
     "categoryNameAr": "عالم الموخيتو",
-    "basePrice": 75,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس موخيتو L",
         "nameEn": "Mojito Cup L",
-        "price": 75,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -22449,7 +22439,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22457,7 +22447,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22465,7 +22455,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22473,7 +22463,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22481,7 +22471,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22489,7 +22479,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22497,7 +22487,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22505,7 +22495,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22513,7 +22503,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -22548,13 +22538,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ابتكار فروتيلا المنعش بنكهة حلوى الجيلي كولا الفوارة",
     "categorySlug": "mojito-world",
     "categoryNameAr": "عالم الموخيتو",
-    "basePrice": 75,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس موخيتو L",
         "nameEn": "Mojito Cup L",
-        "price": 75,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -22566,7 +22556,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22574,7 +22564,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22582,7 +22572,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22590,7 +22580,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22598,7 +22588,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22606,7 +22596,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22614,7 +22604,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22622,7 +22612,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22630,7 +22620,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -22665,13 +22655,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موخيتو استوائي بشرائح الأناناس والليمون والصودا المثلجة",
     "categorySlug": "mojito-world",
     "categoryNameAr": "عالم الموخيتو",
-    "basePrice": 75,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس موخيتو L",
         "nameEn": "Mojito Cup L",
-        "price": 75,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -22683,7 +22673,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22691,7 +22681,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22699,7 +22689,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22707,7 +22697,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22715,7 +22705,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22723,7 +22713,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22731,7 +22721,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22739,7 +22729,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22747,7 +22737,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -22782,13 +22772,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موخيتو ريدبول طاقة فوار مع التوت المشكل والليمون والنعناع",
     "categorySlug": "mojito-world",
     "categoryNameAr": "عالم الموخيتو",
-    "basePrice": 110,
+    "basePrice": 130,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس موخيتو L",
         "nameEn": "Mojito Cup L",
-        "price": 110,
+        "price": 130,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -22800,7 +22790,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22808,7 +22798,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22816,7 +22806,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22824,7 +22814,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22832,7 +22822,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22840,7 +22830,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22848,7 +22838,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22856,7 +22846,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22864,7 +22854,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -22900,13 +22890,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "خلطة الرشاقة الخفيفة من فواكه طبيعية معصورة بدون سكر",
     "categorySlug": "fruitella-diet",
     "categoryNameAr": "دايت فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس دايت L",
         "nameEn": "Diet Cup L",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -22918,7 +22908,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22926,7 +22916,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22934,7 +22924,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22942,7 +22932,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22950,7 +22940,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22958,7 +22948,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22966,7 +22956,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22974,7 +22964,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -22982,7 +22972,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -23017,13 +23007,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مشروب الفتنس الغني بالفيتامينات والمعادن المنشطة",
     "categorySlug": "fruitella-diet",
     "categoryNameAr": "دايت فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس دايت L",
         "nameEn": "Diet Cup L",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -23035,7 +23025,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23043,7 +23033,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23051,7 +23041,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23059,7 +23049,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23067,7 +23057,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23075,7 +23065,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23083,7 +23073,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23091,7 +23081,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23099,7 +23089,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -23134,13 +23124,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عصير طبيعي نقي بقطع الفاكهة الطازجة الخفيفة",
     "categorySlug": "fruitella-diet",
     "categoryNameAr": "دايت فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس دايت L",
         "nameEn": "Diet Cup L",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -23152,7 +23142,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23160,7 +23150,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23168,7 +23158,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23176,7 +23166,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23184,7 +23174,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23192,7 +23182,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23200,7 +23190,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23208,7 +23198,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23216,7 +23206,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -23250,13 +23240,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ديتوكس أخضر طبيعي من الكيوي والتفاح الأخضر والليمون والنعناع",
     "categorySlug": "fruitella-diet",
     "categoryNameAr": "دايت فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس دايت L",
         "nameEn": "Diet Cup L",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -23268,7 +23258,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23276,7 +23266,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23284,7 +23274,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23292,7 +23282,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23300,7 +23290,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23308,7 +23298,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23316,7 +23306,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23324,7 +23314,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23332,7 +23322,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -23367,13 +23357,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "خلطة خفيفة ومحلاة طبيعياً بسكر ستيفيا لإنعاش الجسم",
     "categorySlug": "fruitella-diet",
     "categoryNameAr": "دايت فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس دايت L",
         "nameEn": "Diet Cup L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -23385,7 +23375,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23393,7 +23383,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23401,7 +23391,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23409,7 +23399,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23417,7 +23407,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23425,7 +23415,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23433,7 +23423,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23441,7 +23431,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23449,7 +23439,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -23483,13 +23473,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عصير فروتيلا الخفيف منتقى من أفضل الفواكه قليلة السعرات",
     "categorySlug": "fruitella-diet",
     "categoryNameAr": "دايت فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس دايت L",
         "nameEn": "Diet Cup L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -23501,7 +23491,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23509,7 +23499,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23517,7 +23507,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23525,7 +23515,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23533,7 +23523,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23541,7 +23531,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23549,7 +23539,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23557,7 +23547,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23565,7 +23555,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -23599,13 +23589,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أحدث خلطات دايت فروتيلا المنعشة والخالية تماماً من السكر المضاف",
     "categorySlug": "fruitella-diet",
     "categoryNameAr": "دايت فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس دايت L",
         "nameEn": "Diet Cup L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -23617,7 +23607,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23625,7 +23615,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23633,7 +23623,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23641,7 +23631,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23649,7 +23639,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23657,7 +23647,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23665,7 +23655,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23673,7 +23663,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23681,7 +23671,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -23715,13 +23705,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من قصب للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 50,
+    "basePrice": 60,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 50,
+        "price": 60,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -23731,7 +23721,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 190,
+        "price": 220,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -23742,7 +23732,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23750,7 +23740,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23758,7 +23748,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23766,7 +23756,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23774,7 +23764,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23782,7 +23772,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23790,7 +23780,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23798,7 +23788,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23806,7 +23796,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -23840,13 +23830,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من قصب بالبرتقال للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 70,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 85,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -23856,7 +23846,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 270,
+        "price": 315,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -23867,7 +23857,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23875,7 +23865,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23883,7 +23873,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23891,7 +23881,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23899,7 +23889,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23907,7 +23897,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23915,7 +23905,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23923,7 +23913,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23931,7 +23921,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -23964,13 +23954,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من قصب بالسوبيا للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 70,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 85,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -23980,7 +23970,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 270,
+        "price": 315,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -23991,7 +23981,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -23999,7 +23989,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24007,7 +23997,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24015,7 +24005,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24023,7 +24013,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24031,7 +24021,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24039,7 +24029,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24047,7 +24037,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24055,7 +24045,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -24088,13 +24078,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من قصب بالليمون للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 70,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 85,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -24104,7 +24094,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 270,
+        "price": 315,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -24115,7 +24105,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24123,7 +24113,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24131,7 +24121,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24139,7 +24129,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24147,7 +24137,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24155,7 +24145,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24163,7 +24153,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24171,7 +24161,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24179,7 +24169,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -24212,24 +24202,15 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من قصب بالآيس كريم للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 70,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": true,
-        "availability": "available",
-        "extractionStatus": "verified"
-      },
-      {
-        "id": "4liter",
-        "nameAr": "حجم 4 لتر",
-        "nameEn": "4 Liters",
-        "price": 270,
-        "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
       }
@@ -24239,7 +24220,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24247,7 +24228,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24255,7 +24236,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24263,7 +24244,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24271,7 +24252,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24279,7 +24260,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24287,7 +24268,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24295,7 +24276,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24303,7 +24284,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -24336,15 +24317,25 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من سوبيا للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 90,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 100,
         "volumeLabel": "1L",
         "isDefault": true,
+        "availability": "available",
+        "extractionStatus": "verified"
+      },
+      {
+        "id": "4liter",
+        "nameAr": "حجم 4 لتر",
+        "nameEn": "4 Liters",
+        "price": 360,
+        "volumeLabel": "4L",
+        "isDefault": false,
         "availability": "available",
         "extractionStatus": "verified"
       }
@@ -24354,7 +24345,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24362,7 +24353,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24370,7 +24361,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24378,7 +24369,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24386,7 +24377,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24394,7 +24385,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24402,7 +24393,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24410,7 +24401,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24418,7 +24409,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -24452,13 +24443,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من سوبيا بالمانجو للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 85,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 85,
+        "price": 140,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -24468,7 +24459,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 320,
+        "price": 500,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -24479,7 +24470,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24487,7 +24478,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24495,7 +24486,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24503,7 +24494,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24511,7 +24502,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24519,7 +24510,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24527,7 +24518,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24535,7 +24526,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24543,7 +24534,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -24603,7 +24594,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24611,7 +24602,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24619,7 +24610,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24627,7 +24618,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24635,7 +24626,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24643,7 +24634,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24651,7 +24642,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24659,7 +24650,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24667,7 +24658,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -24700,13 +24691,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من تمر هندي للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 70,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 70,
+        "price": 85,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -24716,7 +24707,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 270,
+        "price": 310,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -24727,7 +24718,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24735,7 +24726,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24743,7 +24734,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24751,7 +24742,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24759,7 +24750,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24767,7 +24758,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24775,7 +24766,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24783,7 +24774,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24791,7 +24782,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -24824,13 +24815,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من خروب للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 75,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 75,
+        "price": 90,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -24840,7 +24831,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 280,
+        "price": 315,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -24851,7 +24842,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24859,7 +24850,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24867,7 +24858,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24875,7 +24866,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24883,7 +24874,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24891,7 +24882,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24899,7 +24890,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24907,7 +24898,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24915,7 +24906,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -24948,13 +24939,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من عناب للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 75,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 75,
+        "price": 90,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -24964,7 +24955,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 280,
+        "price": 315,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -24975,7 +24966,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24983,7 +24974,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24991,7 +24982,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -24999,7 +24990,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25007,7 +24998,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25015,7 +25006,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25023,7 +25014,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25031,7 +25022,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25039,7 +25030,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -25072,13 +25063,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من دوم للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -25088,7 +25079,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 300,
+        "price": 350,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -25099,7 +25090,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25107,7 +25098,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25115,7 +25106,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25123,7 +25114,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25131,7 +25122,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25139,7 +25130,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25147,7 +25138,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25155,7 +25146,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25163,7 +25154,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -25196,13 +25187,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من دوم باللبن للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 95,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -25212,7 +25203,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 320,
+        "price": 380,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -25223,7 +25214,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25231,7 +25222,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25239,7 +25230,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25247,7 +25238,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25255,7 +25246,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25263,7 +25254,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25271,7 +25262,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25279,7 +25270,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25287,7 +25278,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -25320,13 +25311,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من مانجو للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 110,
+    "basePrice": 125,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -25336,7 +25327,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 420,
+        "price": 500,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -25347,7 +25338,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25355,7 +25346,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25363,7 +25354,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25371,7 +25362,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25379,7 +25370,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25387,7 +25378,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25395,7 +25386,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25403,7 +25394,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25411,7 +25402,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -25446,13 +25437,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من جوافة للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -25462,7 +25453,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 310,
+        "price": 360,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -25473,7 +25464,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25481,7 +25472,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25489,7 +25480,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25497,7 +25488,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25505,7 +25496,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25513,7 +25504,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25521,7 +25512,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25529,7 +25520,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25537,7 +25528,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -25570,13 +25561,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من فراولة للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 95,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -25586,7 +25577,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 350,
+        "price": 400,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -25597,7 +25588,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25605,7 +25596,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25613,7 +25604,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25621,7 +25612,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25629,7 +25620,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25637,7 +25628,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25645,7 +25636,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25653,7 +25644,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25661,7 +25652,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -25695,13 +25686,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من برتقال للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -25711,7 +25702,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 350,
+        "price": 400,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -25722,7 +25713,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25730,7 +25721,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25738,7 +25729,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25746,7 +25737,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25754,7 +25745,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25762,7 +25753,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25770,7 +25761,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25778,7 +25769,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25786,7 +25777,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -25819,13 +25810,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من كيوي للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 220,
+    "basePrice": 210,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 220,
+        "price": 210,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -25837,7 +25828,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25845,7 +25836,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25853,7 +25844,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25861,7 +25852,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25869,7 +25860,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25877,7 +25868,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25885,7 +25876,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25893,7 +25884,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25901,7 +25892,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -25934,13 +25925,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من أفوكادو للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 210,
+    "basePrice": 260,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 210,
+        "price": 260,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -25952,7 +25943,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25960,7 +25951,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25968,7 +25959,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25976,7 +25967,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25984,7 +25975,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -25992,7 +25983,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26000,7 +25991,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26008,7 +25999,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26016,7 +26007,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -26050,24 +26041,15 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من أناناس للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 100,
+    "basePrice": 250,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 100,
+        "price": 250,
         "volumeLabel": "1L",
         "isDefault": true,
-        "availability": "available",
-        "extractionStatus": "verified"
-      },
-      {
-        "id": "4liter",
-        "nameAr": "حجم 4 لتر",
-        "nameEn": "4 Liters",
-        "price": 380,
-        "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
       }
@@ -26077,7 +26059,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26085,7 +26067,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26093,7 +26075,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26101,7 +26083,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26109,7 +26091,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26117,7 +26099,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26125,7 +26107,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26133,7 +26115,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26141,7 +26123,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -26174,13 +26156,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من بلح باللبن للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 90,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 115,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -26190,7 +26172,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 320,
+        "price": 440,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -26201,7 +26183,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26209,7 +26191,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26217,7 +26199,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26225,7 +26207,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26233,7 +26215,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26241,7 +26223,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26249,7 +26231,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26257,7 +26239,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26265,7 +26247,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -26298,13 +26280,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من بطيخ للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 80,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 80,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -26314,7 +26296,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 300,
+        "price": 380,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -26325,7 +26307,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26333,7 +26315,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26341,7 +26323,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26349,7 +26331,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26357,7 +26339,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26365,7 +26347,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26373,7 +26355,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26381,7 +26363,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26389,7 +26371,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -26422,13 +26404,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من ليمون للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 90,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 95,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -26438,7 +26420,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 320,
+        "price": 350,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -26449,7 +26431,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26457,7 +26439,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26465,7 +26447,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26473,7 +26455,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26481,7 +26463,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26489,7 +26471,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26497,7 +26479,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26505,7 +26487,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26513,7 +26495,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -26546,13 +26528,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من ليمون نعناع للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 110,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 110,
+        "price": 105,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -26562,7 +26544,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 400,
+        "price": 360,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -26573,7 +26555,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26581,7 +26563,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26589,7 +26571,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26597,7 +26579,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26605,7 +26587,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26613,7 +26595,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26621,7 +26603,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26629,7 +26611,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26637,7 +26619,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -26671,13 +26653,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من موز باللبن للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 85,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 85,
+        "price": 110,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -26687,7 +26669,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "4liter",
         "nameAr": "حجم 4 لتر",
         "nameEn": "4 Liters",
-        "price": 320,
+        "price": 400,
         "volumeLabel": "4L",
         "availability": "available",
         "extractionStatus": "verified"
@@ -26698,7 +26680,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26706,7 +26688,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26714,7 +26696,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26722,7 +26704,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26730,7 +26712,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26738,7 +26720,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26746,7 +26728,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26754,7 +26736,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26762,7 +26744,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -26813,7 +26795,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26821,7 +26803,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26829,7 +26811,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26837,7 +26819,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26845,7 +26827,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26853,7 +26835,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26861,7 +26843,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26869,7 +26851,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26877,7 +26859,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -26937,7 +26919,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26945,7 +26927,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26953,7 +26935,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26961,7 +26943,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26969,7 +26951,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26977,7 +26959,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26985,7 +26967,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -26993,7 +26975,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27001,7 +26983,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -27052,7 +27034,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27060,7 +27042,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27068,7 +27050,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27076,7 +27058,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27084,7 +27066,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27092,7 +27074,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27100,7 +27082,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27108,7 +27090,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27116,7 +27098,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -27167,7 +27149,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27175,7 +27157,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27183,7 +27165,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27191,7 +27173,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27199,7 +27181,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27207,7 +27189,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27215,7 +27197,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27223,7 +27205,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27231,7 +27213,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -27264,13 +27246,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من فيتامين سي للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 90,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 90,
+        "price": 150,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -27282,7 +27264,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27290,7 +27272,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27298,7 +27280,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27306,7 +27288,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27314,7 +27296,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27322,7 +27304,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27330,7 +27312,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27338,7 +27320,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27346,7 +27328,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -27379,13 +27361,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من ميكس خلاط للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -27397,7 +27379,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27405,7 +27387,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27413,7 +27395,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27421,7 +27403,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27429,7 +27411,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27437,7 +27419,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27445,7 +27427,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27453,7 +27435,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27461,7 +27443,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -27494,13 +27476,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة عائلية اقتصادية بحجم لتر أو 4 لتر من نص ضربة للمناسبات والجمعات",
     "categorySlug": "family-packs",
     "categoryNameAr": "العبوات العائلية",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "liter",
         "nameAr": "حجم لتر",
         "nameEn": "1 Liter",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "1L",
         "isDefault": true,
         "availability": "available",
@@ -27512,7 +27494,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27520,7 +27502,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27528,7 +27510,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27536,7 +27518,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27544,7 +27526,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27552,7 +27534,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27560,7 +27542,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27568,7 +27550,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27576,7 +27558,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -27609,13 +27591,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "إسبريسو طازج مع حليب بارد وقطع ثلج لانتعاش الصباح",
     "categorySlug": "cold-drinks",
     "categoryNameAr": "كولد درينك",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كوب بارد مثلج",
         "nameEn": "Iced Cup L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -27627,7 +27609,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27635,7 +27617,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27643,7 +27625,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27651,7 +27633,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27659,7 +27641,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27667,7 +27649,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27675,7 +27657,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27683,7 +27665,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27691,7 +27673,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -27726,13 +27708,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "إسبريسو مع صوص الفستق الحلبي الإيطالي والحليب البارد والثلج",
     "categorySlug": "cold-drinks",
     "categoryNameAr": "كولد درينك",
-    "basePrice": 140,
+    "basePrice": 165,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كوب بارد مثلج",
         "nameEn": "Iced Cup L",
-        "price": 140,
+        "price": 165,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -27744,7 +27726,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27752,7 +27734,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27760,7 +27742,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27768,7 +27750,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27776,7 +27758,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27784,7 +27766,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27792,7 +27774,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27800,7 +27782,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27808,7 +27790,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -27843,13 +27825,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "شوت إسبريسو مزدوج مع الماء البارد ومكعبات الثلج",
     "categorySlug": "cold-drinks",
     "categoryNameAr": "كولد درينك",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "s",
         "nameAr": "حجم S",
         "nameEn": "Small (S)",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "S",
         "isDefault": true,
         "availability": "available",
@@ -27859,7 +27841,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "m",
         "nameAr": "حجم M",
         "nameEn": "Medium (M)",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "M",
         "availability": "available",
         "extractionStatus": "verified"
@@ -27870,7 +27852,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27878,7 +27860,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27886,7 +27868,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27894,7 +27876,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27902,7 +27884,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27910,7 +27892,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27918,7 +27900,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27926,7 +27908,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27934,7 +27916,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -27968,13 +27950,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "إسبريسو وزبدة اللوتس بالحليب البارد وبسكويت لوتس مقرمش",
     "categorySlug": "cold-drinks",
     "categoryNameAr": "كولد درينك",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كوب بارد مثلج",
         "nameEn": "Iced Cup L",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -27986,7 +27968,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -27994,7 +27976,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28002,7 +27984,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28010,7 +27992,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28018,7 +28000,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28026,7 +28008,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28034,7 +28016,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28042,7 +28024,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28050,7 +28032,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -28085,13 +28067,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "إسبريسو بارد مع صوص الكراميل المملح والحليب المثلج",
     "categorySlug": "cold-drinks",
     "categoryNameAr": "كولد درينك",
-    "basePrice": 125,
+    "basePrice": 145,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كوب بارد مثلج",
         "nameEn": "Iced Cup L",
-        "price": 125,
+        "price": 145,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -28103,7 +28085,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28111,7 +28093,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28119,7 +28101,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28127,7 +28109,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28135,7 +28117,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28143,7 +28125,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28151,7 +28133,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28159,7 +28141,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28167,7 +28149,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -28202,13 +28184,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "إسبريسو وحليب مثلج مع صوص الكراميل الذهبي الناعم",
     "categorySlug": "cold-drinks",
     "categoryNameAr": "كولد درينك",
-    "basePrice": 125,
+    "basePrice": 145,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كوب بارد مثلج",
         "nameEn": "Iced Cup L",
-        "price": 125,
+        "price": 145,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -28220,7 +28202,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28228,7 +28210,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28236,7 +28218,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28244,7 +28226,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28252,7 +28234,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28260,7 +28242,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28268,7 +28250,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28276,7 +28258,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28284,7 +28266,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -28318,13 +28300,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج الإسبريسو والشوكولاتة بالحليب البارد والثلج",
     "categorySlug": "cold-drinks",
     "categoryNameAr": "كولد درينك",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كوب بارد مثلج",
         "nameEn": "Iced Cup L",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -28336,7 +28318,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28344,7 +28326,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28352,7 +28334,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28360,7 +28342,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28368,7 +28350,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28376,7 +28358,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28384,7 +28366,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28392,7 +28374,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28400,7 +28382,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -28434,13 +28416,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "شوكولاتة بيضاء ناعمة مع إسبريسو وحليب بارد ومكعبات ثلج",
     "categorySlug": "cold-drinks",
     "categoryNameAr": "كولد درينك",
-    "basePrice": 130,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كوب بارد مثلج",
         "nameEn": "Iced Cup L",
-        "price": 130,
+        "price": 150,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -28452,7 +28434,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28460,7 +28442,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28468,7 +28450,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28476,7 +28458,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28484,7 +28466,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28492,7 +28474,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28500,7 +28482,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28508,7 +28490,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28516,7 +28498,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -28550,13 +28532,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة مشروب الطاقة ريدبول الأصلية المنعشة مبردة ومثلجة",
     "categorySlug": "soft-drinks",
     "categoryNameAr": "سوفت درينك",
-    "basePrice": 85,
+    "basePrice": 90,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "عبوة / كأس مبرد",
         "nameEn": "Chilled Serving",
-        "price": 85,
+        "price": 90,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -28568,7 +28550,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28576,7 +28558,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28584,7 +28566,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28592,7 +28574,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28600,7 +28582,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28608,7 +28590,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28616,7 +28598,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28624,7 +28606,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28632,7 +28614,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -28668,13 +28650,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ريد بول طاقة خالي تماماً من السكر والسعرات الحرارية",
     "categorySlug": "soft-drinks",
     "categoryNameAr": "سوفت درينك",
-    "basePrice": 110,
+    "basePrice": 125,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "عبوة / كأس مبرد",
         "nameEn": "Chilled Serving",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -28686,7 +28668,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28694,7 +28676,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28702,7 +28684,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28710,7 +28692,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28718,7 +28700,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28726,7 +28708,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28734,7 +28716,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28742,7 +28724,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28750,7 +28732,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -28785,13 +28767,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "عبوة ريدبول مثلجة مع شوت إسبريسو إيطالي طازج لطاقة مضاعفة",
     "categorySlug": "soft-drinks",
     "categoryNameAr": "سوفت درينك",
-    "basePrice": 125,
+    "basePrice": 150,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "عبوة / كأس مبرد",
         "nameEn": "Chilled Serving",
-        "price": 125,
+        "price": 150,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -28803,7 +28785,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28811,7 +28793,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28819,7 +28801,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28827,7 +28809,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28835,7 +28817,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28843,7 +28825,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28851,7 +28833,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28859,7 +28841,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28867,7 +28849,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -28903,13 +28885,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ريدبول فوار مع الفراولة والنعناع والليمون ومكعبات الثلج",
     "categorySlug": "soft-drinks",
     "categoryNameAr": "سوفت درينك",
-    "basePrice": 110,
+    "basePrice": 135,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "عبوة / كأس مبرد",
         "nameEn": "Chilled Serving",
-        "price": 110,
+        "price": 135,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -28921,7 +28903,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28929,7 +28911,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28937,7 +28919,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28945,7 +28927,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28953,7 +28935,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28961,7 +28943,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28969,7 +28951,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28977,7 +28959,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -28985,7 +28967,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -29021,13 +29003,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ريدبول منعش مع نكهة الخوخ السكري وأوراق النعناع الفريش",
     "categorySlug": "soft-drinks",
     "categoryNameAr": "سوفت درينك",
-    "basePrice": 110,
+    "basePrice": 135,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "عبوة / كأس مبرد",
         "nameEn": "Chilled Serving",
-        "price": 110,
+        "price": 135,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -29039,7 +29021,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29047,7 +29029,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29055,7 +29037,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29063,7 +29045,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29071,7 +29053,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29079,7 +29061,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29087,7 +29069,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29095,7 +29077,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29103,7 +29085,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -29138,13 +29120,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ريدبول بنكهة الكيوي الحامضة والمنعشة مع الليمون",
     "categorySlug": "soft-drinks",
     "categoryNameAr": "سوفت درينك",
-    "basePrice": 110,
+    "basePrice": 135,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "عبوة / كأس مبرد",
         "nameEn": "Chilled Serving",
-        "price": 110,
+        "price": 135,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -29156,7 +29138,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29164,7 +29146,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29172,7 +29154,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29180,7 +29162,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29188,7 +29170,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29196,7 +29178,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29204,7 +29186,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29212,7 +29194,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29220,7 +29202,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -29255,13 +29237,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ريدبول ممزوج بالتوت الأزرق الملكي والثلج المجروش",
     "categorySlug": "soft-drinks",
     "categoryNameAr": "سوفت درينك",
-    "basePrice": 110,
+    "basePrice": 135,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "عبوة / كأس مبرد",
         "nameEn": "Chilled Serving",
-        "price": 110,
+        "price": 135,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -29273,7 +29255,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29281,7 +29263,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29289,7 +29271,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29297,7 +29279,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29305,7 +29287,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29313,7 +29295,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29321,7 +29303,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29329,7 +29311,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29337,7 +29319,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -29373,13 +29355,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "وافل طازج مقرمش من الخارج وطري من الداخل مغطى بغزارة بالنوتيلا",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -29391,7 +29373,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29399,7 +29381,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29407,7 +29389,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29415,7 +29397,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29423,7 +29405,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29431,7 +29413,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29439,7 +29421,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29447,7 +29429,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29455,7 +29437,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -29493,13 +29475,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "وافل طازج بصلصة وبسكويت اللوتس المقرمش والكراميل",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -29511,7 +29493,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29519,7 +29501,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29527,7 +29509,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29535,7 +29517,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29543,7 +29525,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29551,7 +29533,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29559,7 +29541,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29567,7 +29549,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29575,7 +29557,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -29612,13 +29594,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "وافل بلجيكي مغطى بالشوكولاتة البيضاء السويسرية الناعمة",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 95,
+    "basePrice": 110,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 95,
+        "price": 110,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -29630,7 +29612,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29638,7 +29620,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29646,7 +29628,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29654,7 +29636,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29662,7 +29644,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29670,7 +29652,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29678,7 +29660,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29686,7 +29668,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29694,7 +29676,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -29731,13 +29713,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "وافل ساخن مغطى بالنوتيلا أو اللوتس مع بولة آيس كريم فانيليا باردة",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 105,
+    "basePrice": 120,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 105,
+        "price": 120,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -29749,7 +29731,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29757,7 +29739,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29765,7 +29747,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29773,7 +29755,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29781,7 +29763,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29789,7 +29771,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29797,7 +29779,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29805,7 +29787,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29813,7 +29795,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -29851,13 +29833,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "وافل طازج مزين بقطع الفراولة والمانجو والموز والشوكولاتة",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 120,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 120,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -29869,7 +29851,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29877,7 +29859,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29885,7 +29867,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29893,7 +29875,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29901,7 +29883,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29909,7 +29891,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29917,7 +29899,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29925,7 +29907,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -29933,7 +29915,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -29971,13 +29953,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "حبات ميني بان كيك هشة وذهبية مخبوزة طازجة مع اختيارك من الصوصات",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 60,
+    "basePrice": 70,
     "sizes": [
       {
         "id": "12pcs",
         "nameAr": "12 قطعة",
         "nameEn": "12 Pieces",
-        "price": 60,
+        "price": 70,
         "isDefault": true,
         "availability": "available",
         "extractionStatus": "verified"
@@ -29986,7 +29968,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "24pcs",
         "nameAr": "24 قطعة",
         "nameEn": "24 Pieces",
-        "price": 110,
+        "price": 125,
         "availability": "available",
         "extractionStatus": "verified"
       }
@@ -29996,7 +29978,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30004,7 +29986,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30012,7 +29994,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30020,7 +30002,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30028,7 +30010,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30036,7 +30018,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30044,7 +30026,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30052,7 +30034,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30060,7 +30042,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -30098,13 +30080,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كيك الشوكولاتة الساخن بقلب الشوكولاتة الذائبة السائلة مع بولة آيس كريم",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -30116,7 +30098,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30124,7 +30106,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30132,7 +30114,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30140,7 +30122,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30148,7 +30130,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30156,7 +30138,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30164,7 +30146,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30172,7 +30154,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30180,7 +30162,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -30218,13 +30200,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كيكة شوكولاتة غنية مشربة بموس الشوكولاتة والجاناش الفاخر",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -30236,7 +30218,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30244,7 +30226,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30252,7 +30234,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30260,7 +30242,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30268,7 +30250,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30276,7 +30258,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30284,7 +30266,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30292,7 +30274,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30300,7 +30282,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -30337,13 +30319,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كب / كريب فرنسي رقيق محشو ومغطى بالنوتيلا أو اللوتس",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 50,
+    "basePrice": 60,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 50,
+        "price": 60,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -30355,7 +30337,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30363,7 +30345,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30371,7 +30353,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30379,7 +30361,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30387,7 +30369,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30395,7 +30377,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30403,7 +30385,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30411,7 +30393,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30419,7 +30401,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -30456,13 +30438,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "كيكة الحليب والقشطة الغنية المسقية بالكراميل والشوكولاتة نوتيلا",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 75,
+    "basePrice": 85,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 75,
+        "price": 85,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -30474,7 +30456,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30482,7 +30464,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30490,7 +30472,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30498,7 +30480,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30506,7 +30488,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30514,7 +30496,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30522,7 +30504,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30530,7 +30512,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30538,7 +30520,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -30576,13 +30558,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قشطوطة كيك الحليب بصلصة وبسكويت اللوتس المقرمش",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -30594,7 +30576,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30602,7 +30584,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30610,7 +30592,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30618,7 +30600,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30626,7 +30608,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30634,7 +30616,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30642,7 +30624,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30650,7 +30632,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30658,7 +30640,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -30695,13 +30677,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قشطوطة غنية بكريمة الفستق الحلبي الأصلي وقطع الفستق المحمص",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 110,
+    "basePrice": 125,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -30713,7 +30695,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30721,7 +30703,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30729,7 +30711,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30737,7 +30719,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30745,7 +30727,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30753,7 +30735,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30761,7 +30743,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30769,7 +30751,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30777,7 +30759,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -30815,13 +30797,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "مزيج القشطوطة مع شوكولاتة النوتيلا وبسكويت الأوريو المقرمش",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -30833,7 +30815,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30841,7 +30823,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30849,7 +30831,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30857,7 +30839,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30865,7 +30847,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30873,7 +30855,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30881,7 +30863,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30889,7 +30871,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30897,7 +30879,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -30934,13 +30916,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قشطوطة الحليب والقشطة مغطاة بتشكيلة غنية من المكسرات المحمصة",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 110,
+    "basePrice": 125,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 110,
+        "price": 125,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -30952,7 +30934,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30960,7 +30942,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30968,7 +30950,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30976,7 +30958,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30984,7 +30966,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -30992,7 +30974,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31000,7 +30982,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31008,7 +30990,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31016,7 +30998,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -31053,13 +31035,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قشطوطة مغطاة بقطع مانجو طبيعية فريش وصوص المانجو النقي",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -31071,7 +31053,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31079,7 +31061,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31087,7 +31069,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31095,7 +31077,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31103,7 +31085,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31111,7 +31093,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31119,7 +31101,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31127,7 +31109,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31135,7 +31117,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -31173,13 +31155,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "قشطوطة طازجة مزينة بمكعبات الفواكه الموسمية والعسل",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 90,
+    "basePrice": 105,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 90,
+        "price": 105,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -31191,7 +31173,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31199,7 +31181,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31207,7 +31189,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31215,7 +31197,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31223,7 +31205,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31231,7 +31213,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31239,7 +31221,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31247,7 +31229,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31255,7 +31237,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -31292,13 +31274,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أرز باللبن بلدي بوش مكشكش غني ومحضر على الطريقة الأصيلة",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 35,
+    "basePrice": 45,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 35,
+        "price": 45,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -31310,7 +31292,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31318,7 +31300,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31326,7 +31308,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31334,7 +31316,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31342,7 +31324,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31350,7 +31332,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31358,7 +31340,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31366,7 +31348,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31374,7 +31356,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -31411,13 +31393,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "طاجن أرز باللبن مخبوز في الفرن بوش ذهبي مكرمل شهي",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 35,
+    "basePrice": 45,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 35,
+        "price": 45,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -31429,7 +31411,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31437,7 +31419,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31445,7 +31427,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31453,7 +31435,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31461,7 +31443,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31469,7 +31451,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31477,7 +31459,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31485,7 +31467,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31493,7 +31475,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -31531,13 +31513,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "رقاق مخبوز بالحليب الطبيعي والقشطة والمكسرات مقدم ساخناً من الفرن",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 35,
+    "basePrice": 45,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 35,
+        "price": 45,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -31549,7 +31531,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31557,7 +31539,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31565,7 +31547,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31573,7 +31555,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31581,7 +31563,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31589,7 +31571,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31597,7 +31579,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31605,7 +31587,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31613,7 +31595,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -31651,13 +31633,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أرز باللبن مضاف إليه طبقة سخية من شوكولاتة النوتيلا الذائبة",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -31669,7 +31651,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31677,7 +31659,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31685,7 +31667,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31693,7 +31675,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31701,7 +31683,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31709,7 +31691,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31717,7 +31699,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31725,7 +31707,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31733,7 +31715,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -31770,13 +31752,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أرز باللبن بكريمة وبسكويت اللوتس البلجيكي",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 70,
+    "basePrice": 80,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 70,
+        "price": 80,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -31788,7 +31770,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31796,7 +31778,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31804,7 +31786,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31812,7 +31794,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31820,7 +31802,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31828,7 +31810,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31836,7 +31818,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31844,7 +31826,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31852,7 +31834,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -31889,13 +31871,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أرز باللبن غني بالكاجو واللوز والبندق المحمص والزبيب وجوز الهند",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 85,
+    "basePrice": 100,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 85,
+        "price": 100,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -31907,7 +31889,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31915,7 +31897,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31923,7 +31905,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31931,7 +31913,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31939,7 +31921,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31947,7 +31929,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31955,7 +31937,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31963,7 +31945,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -31971,7 +31953,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -32009,13 +31991,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أرز باللبن مثلج مغطى بقطع مانجو كيت فريش وصوص المانجو",
     "categorySlug": "sweets-desserts",
     "categoryNameAr": "الحلو من فروتيلا",
-    "basePrice": 80,
+    "basePrice": 95,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "حصة حلويات قياسية",
         "nameEn": "Dessert Portion",
-        "price": 80,
+        "price": 95,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -32027,7 +32009,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32035,7 +32017,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32043,7 +32025,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32051,7 +32033,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32059,7 +32041,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32067,7 +32049,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32075,7 +32057,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32083,7 +32065,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32091,7 +32073,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -32129,13 +32111,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك كريمي بالتوت الأزرق مع حبيبات البوبا المضغية اللذيذة",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 110,
+    "basePrice": 130,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 110,
+        "price": 130,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -32147,7 +32129,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32155,7 +32137,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32163,7 +32145,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32171,7 +32153,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32179,7 +32161,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32187,7 +32169,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32195,7 +32177,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32203,7 +32185,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32211,7 +32193,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -32246,13 +32228,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك القهوة المثلجة ممزوج بحبيبات البوبا التايوانية",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 110,
+    "basePrice": 130,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 110,
+        "price": 130,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -32264,7 +32246,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32272,7 +32254,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32280,7 +32262,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32288,7 +32270,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32296,7 +32278,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32304,7 +32286,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32312,7 +32294,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32320,7 +32302,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32328,7 +32310,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -32362,13 +32344,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك التوت المشكل الغني مع كرات البوبا الطرية",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 110,
+    "basePrice": 130,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 110,
+        "price": 130,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -32380,7 +32362,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32388,7 +32370,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32396,7 +32378,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32404,7 +32386,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32412,7 +32394,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32420,7 +32402,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32428,7 +32410,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32436,7 +32418,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32444,7 +32426,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -32478,13 +32460,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك المانجو الاستوائية الكثيفة مع حبيبات البوبا",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 110,
+    "basePrice": 130,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 110,
+        "price": 130,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -32496,7 +32478,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32504,7 +32486,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32512,7 +32494,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32520,7 +32502,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32528,7 +32510,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32536,7 +32518,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32544,7 +32526,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32552,7 +32534,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32560,7 +32542,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -32594,13 +32576,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "ميلك شيك الفراولة اللذيذ بحبيبات البوبا اللطيفة",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 110,
+    "basePrice": 130,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 110,
+        "price": 130,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -32612,7 +32594,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32620,7 +32602,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32628,7 +32610,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32636,7 +32618,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32644,7 +32626,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32652,7 +32634,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32660,7 +32642,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32668,7 +32650,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32676,7 +32658,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -32710,13 +32692,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موخيتو الصودا بنكهة الجيلي كولا وحبيبات البوبا المنعشة",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -32728,7 +32710,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32736,7 +32718,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32744,7 +32726,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32752,7 +32734,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32760,7 +32742,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32768,7 +32750,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32776,7 +32758,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32784,7 +32766,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32792,7 +32774,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -32827,13 +32809,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موخيتو الباشون فروت الاستوائي الفوار مع البوبا",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -32845,7 +32827,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32853,7 +32835,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32861,7 +32843,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32869,7 +32851,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32877,7 +32859,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32885,7 +32867,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32893,7 +32875,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32901,7 +32883,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32909,7 +32891,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -32943,13 +32925,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موخيتو الليمون والنعناع الفريش مع حبيبات البوبا",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -32961,7 +32943,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32969,7 +32951,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32977,7 +32959,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32985,7 +32967,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -32993,7 +32975,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33001,7 +32983,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33009,7 +32991,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33017,7 +32999,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33025,7 +33007,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -33059,13 +33041,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موخيتو التوت الأزرق الفوار المزين بحبيبات البوبا",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -33077,7 +33059,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33085,7 +33067,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33093,7 +33075,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33101,7 +33083,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33109,7 +33091,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33117,7 +33099,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33125,7 +33107,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33133,7 +33115,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33141,7 +33123,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -33175,13 +33157,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "موخيتو التفاح الأخضر المقرمش والحامض مع حبيبات البوبا",
     "categorySlug": "boba-fruitella",
     "categoryNameAr": "بوبا فروتيلا",
-    "basePrice": 100,
+    "basePrice": 115,
     "sizes": [
       {
         "id": "regular",
         "nameAr": "كأس بوبا L",
         "nameEn": "Boba Cup L",
-        "price": 100,
+        "price": 115,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -33193,7 +33175,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-caramel",
         "nameAr": "إضافة سيرب كراميل",
         "nameEn": "Caramel Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33201,7 +33183,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-vanilla",
         "nameAr": "إضافة سيرب فانيليا",
         "nameEn": "Vanilla Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33209,7 +33191,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-hazelnut",
         "nameAr": "إضافة سيرب بندق",
         "nameEn": "Hazelnut Syrup",
-        "price": 25,
+        "price": 35,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33217,7 +33199,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "flavor-white-cream",
         "nameAr": "إضافة وايت كريم فاخر",
         "nameEn": "Premium White Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33225,7 +33207,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nuts",
         "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
         "nameEn": "Mixed Premium Nuts",
-        "price": 40,
+        "price": 50,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33233,7 +33215,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "nutella",
         "nameAr": "إضافة نوتيلا أصلية",
         "nameEn": "Nutella Drizzle",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33241,7 +33223,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "cream",
         "nameAr": "قشطة بلدي طبيعية",
         "nameEn": "Fresh Clotted Cream",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33249,7 +33231,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "boba",
         "nameAr": "حبيبات بوبا Boba Pearls",
         "nameEn": "Boba Pearls",
-        "price": 30,
+        "price": 40,
         "categoryId": "add-flavor",
         "availability": "available"
       },
@@ -33257,7 +33239,7 @@ export const FRUITELLA_PRODUCTS: Product[] = [
         "id": "honey",
         "nameAr": "عسل نحل طبيعي",
         "nameEn": "Pure Natural Honey",
-        "price": 10,
+        "price": 15,
         "categoryId": "add-flavor",
         "availability": "available"
       }
@@ -33290,7 +33272,7 @@ export const FRUITELLA_ADDONS: ProductAddon[] = [
     "id": "flavor-caramel",
     "nameAr": "إضافة سيرب كراميل",
     "nameEn": "Caramel Syrup",
-    "price": 25,
+    "price": 35,
     "categoryId": "add-flavor",
     "availability": "available"
   },
@@ -33298,7 +33280,7 @@ export const FRUITELLA_ADDONS: ProductAddon[] = [
     "id": "flavor-vanilla",
     "nameAr": "إضافة سيرب فانيليا",
     "nameEn": "Vanilla Syrup",
-    "price": 25,
+    "price": 35,
     "categoryId": "add-flavor",
     "availability": "available"
   },
@@ -33306,7 +33288,7 @@ export const FRUITELLA_ADDONS: ProductAddon[] = [
     "id": "flavor-hazelnut",
     "nameAr": "إضافة سيرب بندق",
     "nameEn": "Hazelnut Syrup",
-    "price": 25,
+    "price": 35,
     "categoryId": "add-flavor",
     "availability": "available"
   },
@@ -33314,7 +33296,7 @@ export const FRUITELLA_ADDONS: ProductAddon[] = [
     "id": "flavor-white-cream",
     "nameAr": "إضافة وايت كريم فاخر",
     "nameEn": "Premium White Cream",
-    "price": 30,
+    "price": 40,
     "categoryId": "add-flavor",
     "availability": "available"
   },
@@ -33322,7 +33304,7 @@ export const FRUITELLA_ADDONS: ProductAddon[] = [
     "id": "nuts",
     "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
     "nameEn": "Mixed Premium Nuts",
-    "price": 40,
+    "price": 50,
     "categoryId": "add-flavor",
     "availability": "available"
   },
@@ -33330,7 +33312,7 @@ export const FRUITELLA_ADDONS: ProductAddon[] = [
     "id": "nutella",
     "nameAr": "إضافة نوتيلا أصلية",
     "nameEn": "Nutella Drizzle",
-    "price": 30,
+    "price": 40,
     "categoryId": "add-flavor",
     "availability": "available"
   },
@@ -33338,7 +33320,7 @@ export const FRUITELLA_ADDONS: ProductAddon[] = [
     "id": "cream",
     "nameAr": "قشطة بلدي طبيعية",
     "nameEn": "Fresh Clotted Cream",
-    "price": 30,
+    "price": 40,
     "categoryId": "add-flavor",
     "availability": "available"
   },
@@ -33346,7 +33328,7 @@ export const FRUITELLA_ADDONS: ProductAddon[] = [
     "id": "honey",
     "nameAr": "عسل نحل طبيعي",
     "nameEn": "Pure Natural Honey",
-    "price": 10,
+    "price": 15,
     "categoryId": "add-flavor",
     "availability": "available"
   },
@@ -33354,7 +33336,7 @@ export const FRUITELLA_ADDONS: ProductAddon[] = [
     "id": "boba",
     "nameAr": "حبيبات بوبا Boba Pearls",
     "nameEn": "Boba Pearls",
-    "price": 30,
+    "price": 40,
     "categoryId": "add-flavor",
     "availability": "available"
   }

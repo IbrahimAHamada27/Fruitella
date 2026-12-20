@@ -76,7 +76,9 @@ import { ToastService } from '../../../core/services/toast.service';
               (click)="selectSize(size, $event)"
               [attr.aria-label]="'اختيار حجم ' + size.nameAr + ' بسعر ' + size.price + ' جنيه'">
               <span class="s-name">{{ size.nameAr }}</span>
-              <span class="s-price">{{ size.price }} ج</span>
+              @if (size.price > 0) {
+                <span class="s-price">{{ size.price }} ج</span>
+              }
               @if (getSizeQuantity(size.id) > 0) {
                 <span class="size-count-bubble" title="الكمية المطلوبة من هذا الحجم">
                   {{ getSizeQuantity(size.id) }}
@@ -90,8 +92,12 @@ import { ToastService } from '../../../core/services/toast.service';
         <div class="card-footer">
           <div class="price-box">
             <div class="live-price-row">
-              <span class="price-val">{{ displayedPrice() }}</span>
-              <span class="currency-tag">ج.م</span>
+              @if (displayedPrice() > 0) {
+                <span class="price-val">{{ displayedPrice() }}</span>
+                <span class="currency-tag">ج.م</span>
+              } @else {
+                <span class="price-val" style="font-size: 0.9rem;">حسب الموسم</span>
+              }
             </div>
             @if (product().sizes.length > 1) {
               <span class="active-size-tag">{{ activeSize().nameAr }}</span>
