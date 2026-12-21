@@ -18042,13 +18042,13 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "descriptionAr": "أفوكادو مع زبادي طبيعي وعسل نحل صافٍ لوجبة خفيفة وصحية",
     "categorySlug": "power-fruitella",
     "categoryNameAr": "باور فروتيلا",
-    "basePrice": 125,
+    "basePrice": 140,
     "sizes": [
       {
         "id": "l",
         "nameAr": "حجم L",
         "nameEn": "Size L",
-        "price": 125,
+        "price": 140,
         "volumeLabel": "L",
         "isDefault": true,
         "availability": "available",
@@ -18149,6 +18149,122 @@ export const FRUITELLA_PRODUCTS: Product[] = [
       "أفوكادو طبيعي",
       "عسل نحل",
       "مكسرات"
+    ],
+    "dietary": {
+      "isNatural": true,
+      "isSugarFreeAvailable": true,
+      "containsNuts": true,
+      "containsDairy": true
+    },
+    "verifiedFromAsset": "raw_assets/844340785_122230951760500364_8121428185696562876_n.jpg",
+    "extractionStatus": "verified",
+    "availability": "available"
+  },
+  {
+    "id": "pw-15",
+    "slug": "avocado-honey",
+    "nameAr": "أفوكادو عسل",
+    "nameEn": "Avocado with Honey",
+    "descriptionAr": "أفوكادو كريمي مع عسل نحل طبيعي",
+    "categorySlug": "power-fruitella",
+    "categoryNameAr": "باور فروتيلا",
+    "basePrice": 125,
+    "sizes": [
+      {
+        "id": "l",
+        "nameAr": "حجم L",
+        "nameEn": "Size L",
+        "price": 125,
+        "volumeLabel": "L",
+        "isDefault": true,
+        "availability": "available",
+        "extractionStatus": "verified"
+      }
+    ],
+    "availableAddons": [
+      {
+        "id": "flavor-caramel",
+        "nameAr": "إضافة سيرب كراميل",
+        "nameEn": "Caramel Syrup",
+        "price": 35,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "flavor-vanilla",
+        "nameAr": "إضافة سيرب فانيليا",
+        "nameEn": "Vanilla Syrup",
+        "price": 35,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "flavor-hazelnut",
+        "nameAr": "إضافة سيرب بندق",
+        "nameEn": "Hazelnut Syrup",
+        "price": 35,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "flavor-white-cream",
+        "nameAr": "إضافة وايت كريم فاخر",
+        "nameEn": "Premium White Cream",
+        "price": 40,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "nuts",
+        "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
+        "nameEn": "Mixed Premium Nuts",
+        "price": 50,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "nutella",
+        "nameAr": "إضافة نوتيلا أصلية",
+        "nameEn": "Nutella Drizzle",
+        "price": 40,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "cream",
+        "nameAr": "قشطة بلدي طبيعية",
+        "nameEn": "Fresh Clotted Cream",
+        "price": 40,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "honey",
+        "nameAr": "عسل نحل طبيعي",
+        "nameEn": "Pure Natural Honey",
+        "price": 15,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "boba",
+        "nameAr": "حبيبات بوبا Boba Pearls",
+        "nameEn": "Boba Pearls",
+        "price": 40,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      }
+    ],
+    "image": "/images/brand/fruitella-logo.jpg",
+    "tags": [
+      "باور",
+      "أفوكادو",
+      "مكسرات",
+      "عسل"
+    ],
+    "ingredientsAr": [
+      "أفوكادو",
+      "عسل نحل"
     ],
     "dietary": {
       "isNatural": true,
