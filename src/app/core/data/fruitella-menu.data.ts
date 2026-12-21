@@ -4135,6 +4135,122 @@ export const FRUITELLA_PRODUCTS: Product[] = [
     "availability": "available"
   },
   {
+    "id": "oj-15",
+    "slug": "sugarcane-vanilla",
+    "nameAr": "قصب فانيليا",
+    "nameEn": "Sugarcane Vanilla",
+    "descriptionAr": "قصب طازج بنكهة الفانيليا",
+    "categorySlug": "oriental-juices",
+    "categoryNameAr": "عصائر شرقية",
+    "basePrice": 60,
+    "sizes": [
+      {
+        "id": "l",
+        "nameAr": "حجم L",
+        "nameEn": "Size L",
+        "price": 60,
+        "volumeLabel": "L",
+        "isDefault": true,
+        "availability": "available",
+        "extractionStatus": "verified"
+      }
+    ],
+    "availableAddons": [
+      {
+        "id": "flavor-caramel",
+        "nameAr": "إضافة سيرب كراميل",
+        "nameEn": "Caramel Syrup",
+        "price": 35,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "flavor-vanilla",
+        "nameAr": "إضافة سيرب فانيليا",
+        "nameEn": "Vanilla Syrup",
+        "price": 35,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "flavor-hazelnut",
+        "nameAr": "إضافة سيرب بندق",
+        "nameEn": "Hazelnut Syrup",
+        "price": 35,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "flavor-white-cream",
+        "nameAr": "إضافة وايت كريم فاخر",
+        "nameEn": "Premium White Cream",
+        "price": 40,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "nuts",
+        "nameAr": "مكسرات فاخرة (كاجو ولوز وبندق)",
+        "nameEn": "Mixed Premium Nuts",
+        "price": 50,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "nutella",
+        "nameAr": "إضافة نوتيلا أصلية",
+        "nameEn": "Nutella Drizzle",
+        "price": 40,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "cream",
+        "nameAr": "قشطة بلدي طبيعية",
+        "nameEn": "Fresh Clotted Cream",
+        "price": 40,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "honey",
+        "nameAr": "عسل نحل طبيعي",
+        "nameEn": "Pure Natural Honey",
+        "price": 15,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      },
+      {
+        "id": "boba",
+        "nameAr": "حبيبات بوبا Boba Pearls",
+        "nameEn": "Boba Pearls",
+        "price": 40,
+        "categoryId": "add-flavor",
+        "availability": "available"
+      }
+    ],
+    "image": "/images/products/sugarcane-milk.png",
+    "isFeatured": false,
+    "isBestSeller": false,
+    "tags": [
+      "شرقي",
+      "طبيعي",
+      "تراثي"
+    ],
+    "ingredientsAr": [
+      "قصب فانيليا"
+    ],
+    "dietary": {
+      "isNatural": true,
+      "isSugarFreeAvailable": false,
+      "containsNuts": false,
+      "containsDairy": true
+    },
+    "verifiedFromAsset": "raw_assets/843449293_122230951970500364_8911570488052115153_n.jpg",
+    "extractionStatus": "verified",
+    "availability": "available"
+  },
+  {
     "id": "oj-9",
     "slug": "tamarind-natural",
     "nameAr": "تمر هندي طبيعي",
